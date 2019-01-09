@@ -1,0 +1,19 @@
+target_cpu = "arm64"
+android_channel = "stable"
+is_clang = true
+
+target_os="android"
+is_debug=false
+is_official_build=true
+is_chrome_branded=false
+use_official_google_api_keys=false
+ffmpeg_branding="Chrome"
+proprietary_codecs=true
+enable_remoting=true
+is_component_build=false
+symbol_level=0
+enable_nacl=false
+remove_webcore_debug_symbols=true
+android_default_version_name="71.0.3578.99"
+android_default_version_code="357809950"
+enable_resource_whitelist_generation=false
