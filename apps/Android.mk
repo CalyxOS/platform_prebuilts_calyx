@@ -17,5 +17,5 @@ LOCAL_REQUIRED_MODULES := \
         libwebviewchromium_plat_support
 LOCAL_MODULE_TARGET_ARCH := arm64
 LOCAL_MODULE_CLASS := APPS
-LOCAL_OVERRIDES_PACKAGES := webview
+LOCAL_OVERRIDES_PACKAGES := webview Browser2
 include $(BUILD_PREBUILT)
