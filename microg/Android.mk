@@ -5,7 +5,7 @@ LOCAL_MODULE := GmsCore
 LOCAL_SRC_FILES := GmsCore/GmsCore.apk
 LOCAL_CERTIFICATE := $(DEFAULT_SYSTEM_DEV_CERTIFICATE)
 LOCAL_MODULE_CLASS := APPS
-LOCAL_REQUIRED_MODULES := privapp-permissions-microg.xml default-permissions-microg.xml
+LOCAL_REQUIRED_MODULES := privapp-permissions-microg.xml default-permissions-microg.xml whitelist-microg.xml
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
@@ -28,5 +28,13 @@ LOCAL_MODULE := default-permissions-microg.xml
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_PATH := $(TARGET_OUT_ETC)/default-permissions
+LOCAL_SRC_FILES := $(LOCAL_MODULE)
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := whitelist-microg.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_PATH := $(TARGET_OUT_ETC)/sysconfig
 LOCAL_SRC_FILES := $(LOCAL_MODULE)
 include $(BUILD_PREBUILT)
