@@ -1,8 +1,13 @@
-target_cpu = "arm64"
-android_channel = "stable"
-is_clang = true
-
+# Build arguments go here.
+# See "gn args <out_dir> --list" for available build arguments.
 target_os="android"
+target_cpu="arm64"
+
+android_channel="stable"
+android_default_version_name="73.0.3683.90"
+android_default_version_code="368309050"
+
+is_clang=true
 is_debug=false
 is_official_build=true
 is_chrome_branded=false
@@ -14,6 +19,5 @@ is_component_build=false
 symbol_level=0
 enable_nacl=false
 remove_webcore_debug_symbols=true
-android_default_version_name="73.0.3683.75"
-android_default_version_code="368307550"
 enable_resource_whitelist_generation=false
+fieldtrial_testing_like_official_build=true
