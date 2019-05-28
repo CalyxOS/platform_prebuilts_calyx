@@ -1,0 +1,117 @@
+From 169fe1016cf42818f0ff8aefb6166371a3235d36 Mon Sep 17 00:00:00 2001
+From: Chirayu Desai <chirayudesai1@gmail.com>
+Date: Fri, 15 Mar 2019 19:38:38 +0530
+Subject: [PATCH] Enable all the things by default
+
+* Enable device registration, GCM and SafetyNet by default
+* We provide the option to either completely disable microG, or
+  have it present, so it makes sense to enable all the internal options
+  as well.
+* Avoids silent failure of some apps when microG is enabled/included
+  but some of the options aren't.
+---
+ .../src/main/java/org/microg/gms/checkin/CheckinManager.java  | 2 +-
+ .../src/main/java/org/microg/gms/checkin/CheckinService.java  | 2 +-
+ .../src/main/java/org/microg/gms/checkin/TriggerReceiver.java | 2 +-
+ .../src/main/java/org/microg/gms/gcm/GcmPrefs.java            | 2 +-
+ .../src/main/java/org/microg/gms/snet/SafetyNetPrefs.java     | 4 ++--
+ .../src/main/java/org/microg/gms/ui/CheckinFragment.java      | 2 +-
+ .../src/main/java/org/microg/gms/ui/SettingsActivity.java     | 2 +-
+ 7 files changed, 8 insertions(+), 8 deletions(-)
+
+diff --git a/play-services-core/src/main/java/org/microg/gms/checkin/CheckinManager.java b/play-services-core/src/main/java/org/microg/gms/checkin/CheckinManager.java
+index 4b67bdd564..b8cfc399cc 100644
+--- a/play-services-core/src/main/java/org/microg/gms/checkin/CheckinManager.java
++++ b/play-services-core/src/main/java/org/microg/gms/checkin/CheckinManager.java
+@@ -43,7 +43,7 @@ public class CheckinManager {
+         LastCheckinInfo info = LastCheckinInfo.read(context);
+         if (!force && info.lastCheckin > System.currentTimeMillis() - MIN_CHECKIN_INTERVAL)
+             return null;
+-        if (!PreferenceManager.getDefaultSharedPreferences(context).getBoolean(PREF_ENABLE_CHECKIN, false))
++        if (!PreferenceManager.getDefaultSharedPreferences(context).getBoolean(PREF_ENABLE_CHECKIN, true))
+             return null;
+         List<CheckinClient.Account> accounts = new ArrayList<CheckinClient.Account>();
+         AccountManager accountManager = AccountManager.get(context);
+diff --git a/play-services-core/src/main/java/org/microg/gms/checkin/CheckinService.java b/play-services-core/src/main/java/org/microg/gms/checkin/CheckinService.java
+index 9fc69307da..a7f3371537 100644
+--- a/play-services-core/src/main/java/org/microg/gms/checkin/CheckinService.java
++++ b/play-services-core/src/main/java/org/microg/gms/checkin/CheckinService.java
+@@ -55,7 +55,7 @@ public class CheckinService extends IntentService {
+     @Override
+     protected void onHandleIntent(Intent intent) {
+         try {
+-            if (PreferenceManager.getDefaultSharedPreferences(this).getBoolean(PREF_ENABLE_CHECKIN, false)) {
++            if (PreferenceManager.getDefaultSharedPreferences(this).getBoolean(PREF_ENABLE_CHECKIN, true)) {
+                 LastCheckinInfo info = CheckinManager.checkin(this, intent.getBooleanExtra(EXTRA_FORCE_CHECKIN, false));
+                 if (info != null) {
+                     Log.d(TAG, "Checked in as " + Long.toHexString(info.androidId));
+diff --git a/play-services-core/src/main/java/org/microg/gms/checkin/TriggerReceiver.java b/play-services-core/src/main/java/org/microg/gms/checkin/TriggerReceiver.java
+index fbb8aaca37..847d229952 100644
+--- a/play-services-core/src/main/java/org/microg/gms/checkin/TriggerReceiver.java
++++ b/play-services-core/src/main/java/org/microg/gms/checkin/TriggerReceiver.java
+@@ -34,7 +34,7 @@ public class TriggerReceiver extends WakefulBroadcastReceiver {
+         boolean force = "android.provider.Telephony.SECRET_CODE".equals(intent.getAction());
+         ConnectivityManager cm = (ConnectivityManager) context.getSystemService(Context.CONNECTIVITY_SERVICE);
+ 
+-        if (PreferenceManager.getDefaultSharedPreferences(context).getBoolean(PREF_ENABLE_CHECKIN, false) || force) {
++        if (PreferenceManager.getDefaultSharedPreferences(context).getBoolean(PREF_ENABLE_CHECKIN, true) || force) {
+             if (ConnectivityManager.CONNECTIVITY_ACTION.equals(intent.getAction()) &&
+                     LastCheckinInfo.read(context).lastCheckin > System.currentTimeMillis() - REGULAR_CHECKIN_INTERVAL) {
+                 return;
+diff --git a/play-services-core/src/main/java/org/microg/gms/gcm/GcmPrefs.java b/play-services-core/src/main/java/org/microg/gms/gcm/GcmPrefs.java
+index d0cc000f95..5f8b9feb7f 100644
+--- a/play-services-core/src/main/java/org/microg/gms/gcm/GcmPrefs.java
++++ b/play-services-core/src/main/java/org/microg/gms/gcm/GcmPrefs.java
+@@ -83,7 +83,7 @@ public class GcmPrefs implements SharedPreferences.OnSharedPreferenceChangeListe
+         gcmLogEnabled = defaultPreferences.getBoolean(PREF_FULL_LOG, true);
+         lastPersistedId = defaultPreferences.getString(PREF_LAST_PERSISTENT_ID, "");
+         confirmNewApps = defaultPreferences.getBoolean(PREF_CONFIRM_NEW_APPS, false);
+-        gcmEnabled = defaultPreferences.getBoolean(PREF_ENABLE_GCM, false);
++        gcmEnabled = defaultPreferences.getBoolean(PREF_ENABLE_GCM, true);
+ 
+         networkMobile = Integer.parseInt(defaultPreferences.getString(PREF_NETWORK_MOBILE, "0"));
+         networkWifi = Integer.parseInt(defaultPreferences.getString(PREF_NETWORK_WIFI, "0"));
+diff --git a/play-services-core/src/main/java/org/microg/gms/snet/SafetyNetPrefs.java b/play-services-core/src/main/java/org/microg/gms/snet/SafetyNetPrefs.java
+index a64757916f..e717e1dc9c 100644
+--- a/play-services-core/src/main/java/org/microg/gms/snet/SafetyNetPrefs.java
++++ b/play-services-core/src/main/java/org/microg/gms/snet/SafetyNetPrefs.java
+@@ -56,8 +56,8 @@ public class SafetyNetPrefs implements SharedPreferences.OnSharedPreferenceChang
+     }
+ 
+     public void update() {
+-        disabled = defaultPreferences.getBoolean(PREF_SNET_DISABLED, true);
+-        official = defaultPreferences.getBoolean(PREF_SNET_OFFICIAL, false);
++        disabled = defaultPreferences.getBoolean(PREF_SNET_DISABLED, false);
++        official = defaultPreferences.getBoolean(PREF_SNET_OFFICIAL, true);
+         selfSigned = defaultPreferences.getBoolean(PREF_SNET_SELF_SIGNED, false);
+         thirdParty = defaultPreferences.getBoolean(PREF_SNET_THIRD_PARTY, false);
+         customUrl = defaultPreferences.getString(PREF_SNET_CUSTOM_URL, null);
+diff --git a/play-services-core/src/main/java/org/microg/gms/ui/CheckinFragment.java b/play-services-core/src/main/java/org/microg/gms/ui/CheckinFragment.java
+index 24b662e7be..0cb277c540 100644
+--- a/play-services-core/src/main/java/org/microg/gms/ui/CheckinFragment.java
++++ b/play-services-core/src/main/java/org/microg/gms/ui/CheckinFragment.java
+@@ -37,7 +37,7 @@ public class CheckinFragment extends SwitchBarResourceSettingsFragment {
+     public void onActivityCreated(Bundle savedInstanceState) {
+         super.onActivityCreated(savedInstanceState);
+ 
+-        switchBar.setChecked(PreferenceManager.getDefaultSharedPreferences(getContext()).getBoolean(PREF_ENABLE_CHECKIN, false));
++        switchBar.setChecked(PreferenceManager.getDefaultSharedPreferences(getContext()).getBoolean(PREF_ENABLE_CHECKIN, true));
+     }
+ 
+     @Override
+diff --git a/play-services-core/src/main/java/org/microg/gms/ui/SettingsActivity.java b/play-services-core/src/main/java/org/microg/gms/ui/SettingsActivity.java
+index 0ff66731b2..27b5548325 100644
+--- a/play-services-core/src/main/java/org/microg/gms/ui/SettingsActivity.java
++++ b/play-services-core/src/main/java/org/microg/gms/ui/SettingsActivity.java
+@@ -104,7 +104,7 @@ public class SettingsActivity extends AbstractDashboardActivity {
+                     Preferences.splitBackendString(unifiedNlPrefs.getGeocoderBackends()).length;
+             findPreference(PREF_UNIFIEDNLP).setSummary(getResources().getQuantityString(R.plurals.pref_unifiednlp_summary, backendCount, backendCount));
+ 
+-            boolean checkinEnabled = PreferenceManager.getDefaultSharedPreferences(getContext()).getBoolean(PREF_ENABLE_CHECKIN, false);
++            boolean checkinEnabled = PreferenceManager.getDefaultSharedPreferences(getContext()).getBoolean(PREF_ENABLE_CHECKIN, true);
+             findPreference(PREF_CHECKIN).setSummary(checkinEnabled ? R.string.service_status_enabled : R.string.service_status_disabled);
+         }
+     }
+-- 
+2.21.0
+
