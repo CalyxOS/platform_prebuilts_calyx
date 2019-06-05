@@ -1,17 +1,17 @@
-From badb744711c0448d9280f5fb5bcf94fa17d281ee Mon Sep 17 00:00:00 2001
+From ae6aa8dccf304a7951c0b88cf642d95c81f4c130 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Sun, 6 Aug 2017 12:45:14 -0400
-Subject: [PATCH 18/18] use Chromium branding in more places
+Subject: [PATCH 11/13] use Chromium branding in more places
 
 ---
  chrome/android/java/strings/android_chrome_strings.grd | 4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/chrome/android/java/strings/android_chrome_strings.grd b/chrome/android/java/strings/android_chrome_strings.grd
-index cb556e1bfc07..b31ae72d5ec8 100644
+index 8b90acd256..8c053a708d 100644
 --- a/chrome/android/java/strings/android_chrome_strings.grd
 +++ b/chrome/android/java/strings/android_chrome_strings.grd
-@@ -1435,7 +1435,7 @@ Your Google account may have other forms of browsing history like searches and a
+@@ -1540,7 +1540,7 @@ Your Google account may have other forms of browsing history like searches and a
  
        <!-- About Chrome preferences -->
        <message name="IDS_PREFS_ABOUT_CHROME" desc="Title for the About Chrome page. [CHAR-LIMIT=32]">
@@ -19,8 +19,8 @@ index cb556e1bfc07..b31ae72d5ec8 100644
 +        About Chromium
        </message>
        <message name="IDS_LEGAL_INFORMATION_SUMMARY" desc="Summary for legal information" meaning="Android">
-         Copyright <ph name="year">%1$d<ex>2014</ex></ph> Google Inc. All rights reserved.
-@@ -1497,7 +1497,7 @@ Your Google account may have other forms of browsing history like searches and a
+         Copyright <ph name="year">%1$d<ex>2014</ex></ph> Google LLC. All rights reserved.
+@@ -1599,7 +1599,7 @@ Your Google account may have other forms of browsing history like searches and a
        </message>
  
        <message name="IDS_POWERED_BY_CHROME_MESSAGE" desc="A message indicating that the current page is running in Chrome.">

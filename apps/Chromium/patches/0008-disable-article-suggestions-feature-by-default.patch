@@ -1,25 +1,25 @@
-From ed51777e75abc6f6e2d90e9088b2b0aa3f2dde17 Mon Sep 17 00:00:00 2001
+From 9b3ba53f4f6b6fcd8087638926b5610863864197 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Thu, 8 Mar 2018 22:43:12 -0500
-Subject: [PATCH 12/20] disable article suggestions feature by default
+Subject: [PATCH 08/13] disable article suggestions feature by default
 
 ---
  components/ntp_snippets/features.cc | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/components/ntp_snippets/features.cc b/components/ntp_snippets/features.cc
-index a8bd7d167464..d950b1d5d30f 100644
+index d9bfeb9b32..995c16e95c 100644
 --- a/components/ntp_snippets/features.cc
 +++ b/components/ntp_snippets/features.cc
-@@ -34,7 +34,7 @@ const base::Feature* const kAllFeatures[] = {
+@@ -41,7 +41,7 @@ const base::Feature* const kAllFeatures[] = {
      &kRemoteSuggestionsBackendFeature};
  
  const base::Feature kArticleSuggestionsFeature{
 -    "NTPArticleSuggestions", base::FEATURE_ENABLED_BY_DEFAULT};
 +    "NTPArticleSuggestions", base::FEATURE_DISABLED_BY_DEFAULT};
  
- const base::Feature kBookmarkSuggestionsFeature{
-     "NTPBookmarkSuggestions", base::FEATURE_ENABLED_BY_DEFAULT};
+ const base::Feature kRemoteSuggestionsEmulateM58FetchingSchedule{
+     "RemoteSuggestionsEmulateM58FetchingSchedule",
 -- 
 2.21.0
 

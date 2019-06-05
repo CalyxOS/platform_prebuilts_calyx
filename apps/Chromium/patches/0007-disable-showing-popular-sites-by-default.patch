@@ -1,14 +1,14 @@
-From f0f4951679962458459e3c701d0acb839eefaac4 Mon Sep 17 00:00:00 2001
+From bc9b18d09ccf50759cb3649ee4cac9ed118d334a Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Tue, 6 Mar 2018 00:27:41 -0500
-Subject: [PATCH 11/20] disable showing popular sites by default
+Subject: [PATCH 07/13] disable showing popular sites by default
 
 ---
  components/ntp_tiles/constants.cc | 4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/components/ntp_tiles/constants.cc b/components/ntp_tiles/constants.cc
-index b40488bcd098..3cfb203d065a 100644
+index b40488bcd0..3cfb203d06 100644
 --- a/components/ntp_tiles/constants.cc
 +++ b/components/ntp_tiles/constants.cc
 @@ -12,7 +12,7 @@ namespace ntp_tiles {

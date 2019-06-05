@@ -1,0 +1,357 @@
+From 4a93cf05c10056e0e1d7e40dd0c91257ca8651cd Mon Sep 17 00:00:00 2001
+From: Chirayu Desai <chirayudesai1@gmail.com>
+Date: Wed, 5 Jun 2019 14:57:37 +0530
+Subject: [PATCH 12/13] Revert "Remove the features::kGrantNotificationsToDSE
+ feature"
+
+This reverts commit 81f6b465cb6465964e4707c68c07a6f1aba07400.
+---
+ chrome/browser/about_flags.cc                 |   7 ++
+ .../search_permissions_service.cc             |  32 +++++-
+ .../search_permissions_service_unittest.cc    | 106 ++++++++++++++++++
+ ...browsing_data_remover_delegate_unittest.cc |   3 +-
+ chrome/browser/flag-metadata.json             |   5 +
+ chrome/browser/flag_descriptions.cc           |   6 +
+ chrome/browser/flag_descriptions.h            |   3 +
+ chrome/common/chrome_features.cc              |   5 +
+ chrome/common/chrome_features.h               |   5 +
+ 9 files changed, 166 insertions(+), 6 deletions(-)
+
+diff --git a/chrome/browser/about_flags.cc b/chrome/browser/about_flags.cc
+index 30f8b03e98..9bdfd68f9f 100644
+--- a/chrome/browser/about_flags.cc
++++ b/chrome/browser/about_flags.cc
+@@ -2979,6 +2979,13 @@ const FeatureEntry kFeatureEntries[] = {
+      flag_descriptions::kEnableNetworkLoggingToFileDescription, kOsAll,
+      SINGLE_VALUE_TYPE(network::switches::kLogNetLog)},
+ 
++#if defined(OS_ANDROID)
++    {"grant-notifications-to-dse",
++     flag_descriptions::kGrantNotificationsToDSEName,
++     flag_descriptions::kGrantNotificationsToDSENameDescription, kOsAndroid,
++     FEATURE_VALUE_TYPE(features::kGrantNotificationsToDSE)},
++#endif
++
+     {"enable-mark-http-as", flag_descriptions::kMarkHttpAsName,
+      flag_descriptions::kMarkHttpAsDescription, kOsAll,
+      FEATURE_WITH_PARAMS_VALUE_TYPE(
+diff --git a/chrome/browser/android/search_permissions/search_permissions_service.cc b/chrome/browser/android/search_permissions/search_permissions_service.cc
+index 70daef07a7..26537c38a4 100644
+--- a/chrome/browser/android/search_permissions/search_permissions_service.cc
++++ b/chrome/browser/android/search_permissions/search_permissions_service.cc
+@@ -6,6 +6,7 @@
+ 
+ #include "base/bind.h"
+ #include "base/callback.h"
++#include "base/feature_list.h"
+ #include "base/values.h"
+ #include "chrome/browser/android/search_permissions/search_geolocation_disclosure_tab_helper.h"
+ #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
+@@ -13,6 +14,7 @@
+ #include "chrome/browser/profiles/profile.h"
+ #include "chrome/browser/search_engines/template_url_service_factory.h"
+ #include "chrome/browser/search_engines/ui_thread_search_terms_data.h"
++#include "chrome/common/chrome_features.h"
+ #include "chrome/common/pref_names.h"
+ #include "components/content_settings/core/browser/content_settings_utils.h"
+ #include "components/content_settings/core/browser/host_content_settings_map.h"
+@@ -170,6 +172,11 @@ SearchPermissionsService::SearchPermissionsService(Profile* profile)
+ bool SearchPermissionsService::IsPermissionControlledByDSE(
+     ContentSettingsType type,
+     const url::Origin& requesting_origin) {
++  if (type == CONTENT_SETTINGS_TYPE_NOTIFICATIONS &&
++      !base::FeatureList::IsEnabled(features::kGrantNotificationsToDSE)) {
++    return false;
++  }
++
+   if (type != CONTENT_SETTINGS_TYPE_GEOLOCATION &&
+       type != CONTENT_SETTINGS_TYPE_NOTIFICATIONS) {
+     return false;
+@@ -195,7 +202,8 @@ void SearchPermissionsService::ResetDSEPermission(ContentSettingsType type) {
+ 
+ void SearchPermissionsService::ResetDSEPermissions() {
+   ResetDSEPermission(CONTENT_SETTINGS_TYPE_GEOLOCATION);
+-  ResetDSEPermission(CONTENT_SETTINGS_TYPE_NOTIFICATIONS);
++  if (base::FeatureList::IsEnabled(features::kGrantNotificationsToDSE))
++    ResetDSEPermission(CONTENT_SETTINGS_TYPE_NOTIFICATIONS);
+ }
+ 
+ void SearchPermissionsService::Shutdown() {
+@@ -229,9 +237,12 @@ void SearchPermissionsService::OnDSEChanged() {
+           pref.geolocation_setting_to_restore, old_dse_name != new_dse_name);
+   ContentSetting notifications_setting_to_restore =
+       pref.notifications_setting_to_restore;
+-  notifications_setting_to_restore = UpdatePermissionAndReturnPrevious(
+-      CONTENT_SETTINGS_TYPE_NOTIFICATIONS, old_dse_origin, new_dse_origin,
+-      pref.notifications_setting_to_restore, old_dse_name != new_dse_name);
++  // Only update the notifications part of the pref if the feature is enabled.
++  if (base::FeatureList::IsEnabled(features::kGrantNotificationsToDSE)) {
++    notifications_setting_to_restore = UpdatePermissionAndReturnPrevious(
++        CONTENT_SETTINGS_TYPE_NOTIFICATIONS, old_dse_origin, new_dse_origin,
++        pref.notifications_setting_to_restore, old_dse_name != new_dse_name);
++  }
+ 
+   // Write the pref for restoring the old values when the DSE changes.
+   pref.dse_name = new_dse_name;
+@@ -391,7 +402,8 @@ void SearchPermissionsService::InitializeSettingsIfNeeded() {
+ 
+   // Initialize the notifications part of the pref if needed.
+   PrefValue pref = GetDSEPref();
+-  if (pref.notifications_setting_to_restore == CONTENT_SETTING_DEFAULT) {
++  if (base::FeatureList::IsEnabled(features::kGrantNotificationsToDSE) &&
++      pref.notifications_setting_to_restore == CONTENT_SETTING_DEFAULT) {
+     ContentSetting notifications_setting_to_restore =
+         GetContentSetting(dse_origin, CONTENT_SETTINGS_TYPE_NOTIFICATIONS);
+     ContentSetting dse_notifications_setting = notifications_setting_to_restore;
+@@ -410,6 +422,16 @@ void SearchPermissionsService::InitializeSettingsIfNeeded() {
+     // Write the pref for restoring the old values when the DSE changes.
+     pref.notifications_setting_to_restore = notifications_setting_to_restore;
+     SetDSEPref(pref);
++  } else if (!base::FeatureList::IsEnabled(
++                 features::kGrantNotificationsToDSE) &&
++             pref.notifications_setting_to_restore != CONTENT_SETTING_DEFAULT) {
++    // Handle the case where the feature has been disabled. Restore the pref
++    // value and reset the setting to restore to DEFAULT.
++    RestoreOldSettingAndReturnPrevious(GURL(pref.dse_origin),
++                                       CONTENT_SETTINGS_TYPE_NOTIFICATIONS,
++                                       pref.notifications_setting_to_restore);
++    pref.notifications_setting_to_restore = CONTENT_SETTING_DEFAULT;
++    SetDSEPref(pref);
+   }
+ }
+ 
+diff --git a/chrome/browser/android/search_permissions/search_permissions_service_unittest.cc b/chrome/browser/android/search_permissions/search_permissions_service_unittest.cc
+index ce1d17820c..9df0fc8f59 100644
+--- a/chrome/browser/android/search_permissions/search_permissions_service_unittest.cc
++++ b/chrome/browser/android/search_permissions/search_permissions_service_unittest.cc
+@@ -9,10 +9,12 @@
+ 
+ #include "base/callback.h"
+ #include "base/strings/utf_string_conversions.h"
++#include "base/test/scoped_feature_list.h"
+ #include "chrome/browser/android/search_permissions/search_geolocation_disclosure_tab_helper.h"
+ #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
+ #include "chrome/browser/permissions/permission_decision_auto_blocker.h"
+ #include "chrome/browser/permissions/permission_result.h"
++#include "chrome/common/chrome_features.h"
+ #include "chrome/common/pref_names.h"
+ #include "chrome/test/base/testing_profile.h"
+ #include "components/content_settings/core/browser/host_content_settings_map.h"
+@@ -73,6 +75,11 @@ class TestSearchEngineDelegate
+ 
+ class SearchPermissionsServiceTest : public testing::Test {
+  public:
++  SearchPermissionsServiceTest() {
++    scoped_feature_list_.InitAndEnableFeature(
++        features::kGrantNotificationsToDSE);
++  }
++
+   void SetUp() override {
+     profile_.reset(new TestingProfile);
+ 
+@@ -166,6 +173,8 @@ class SearchPermissionsServiceTest : public testing::Test {
+   // This is owned by the SearchPermissionsService which is owned by the
+   // profile.
+   TestSearchEngineDelegate* test_delegate_;
++
++  base::test::ScopedFeatureList scoped_feature_list_;
+ };
+ 
+ TEST_F(SearchPermissionsServiceTest, Initialization) {
+@@ -639,3 +648,100 @@ TEST_F(SearchPermissionsServiceTest, ResetDSEPermissions) {
+   EXPECT_EQ(CONTENT_SETTING_BLOCK,
+             GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_GEOLOCATION));
+ }
++
++TEST_F(SearchPermissionsServiceTest, GrantNotificationsToDSEFeatureDisabled) {
++  base::test::ScopedFeatureList scoped_feature_list;
++  scoped_feature_list.InitAndDisableFeature(features::kGrantNotificationsToDSE);
++
++  SetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_NOTIFICATIONS,
++                    CONTENT_SETTING_DEFAULT);
++  SetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_GEOLOCATION,
++                    CONTENT_SETTING_DEFAULT);
++  ReinitializeService(true /* clear_pref */);
++  test_delegate()->ChangeDSEOrigin(kGoogleURL);
++
++  // Only geolocation should be granted to the DSE.
++  EXPECT_EQ(CONTENT_SETTING_ALLOW,
++            GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_GEOLOCATION));
++  EXPECT_EQ(CONTENT_SETTING_ASK,
++            GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_NOTIFICATIONS));
++
++  // Only geolocation should be granted when changing DSEs.
++  test_delegate()->ChangeDSEOrigin(kGoogleAusURL);
++
++  EXPECT_EQ(CONTENT_SETTING_ASK,
++            GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_GEOLOCATION));
++  EXPECT_EQ(CONTENT_SETTING_ASK,
++            GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_NOTIFICATIONS));
++
++  EXPECT_EQ(
++      CONTENT_SETTING_ALLOW,
++      GetContentSetting(kGoogleAusURL, CONTENT_SETTINGS_TYPE_GEOLOCATION));
++  EXPECT_EQ(
++      CONTENT_SETTING_ASK,
++      GetContentSetting(kGoogleAusURL, CONTENT_SETTINGS_TYPE_NOTIFICATIONS));
++
++  EXPECT_TRUE(GetService()->IsPermissionControlledByDSE(
++      CONTENT_SETTINGS_TYPE_GEOLOCATION, ToOrigin(kGoogleAusURL)));
++  EXPECT_FALSE(GetService()->IsPermissionControlledByDSE(
++      CONTENT_SETTINGS_TYPE_NOTIFICATIONS, ToOrigin(kGoogleAusURL)));
++
++  // Resetting the DSE setting should only impact geolocation.
++  SetContentSetting(kGoogleAusURL, CONTENT_SETTINGS_TYPE_GEOLOCATION,
++                    CONTENT_SETTING_BLOCK);
++  SetContentSetting(kGoogleAusURL, CONTENT_SETTINGS_TYPE_NOTIFICATIONS,
++                    CONTENT_SETTING_BLOCK);
++  GetService()->ResetDSEPermissions();
++  EXPECT_EQ(
++      CONTENT_SETTING_ALLOW,
++      GetContentSetting(kGoogleAusURL, CONTENT_SETTINGS_TYPE_GEOLOCATION));
++  EXPECT_EQ(
++      CONTENT_SETTING_BLOCK,
++      GetContentSetting(kGoogleAusURL, CONTENT_SETTINGS_TYPE_NOTIFICATIONS));
++}
++
++TEST_F(SearchPermissionsServiceTest,
++       GrantNotificationsToDSEFeatureEnabledThenDisabled) {
++  EXPECT_EQ(CONTENT_SETTING_ALLOW,
++            GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_GEOLOCATION));
++  EXPECT_EQ(CONTENT_SETTING_ALLOW,
++            GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_NOTIFICATIONS));
++
++  // When the feature flag was enabled previously and is then disabled, the
++  // notifications permission should be restored to its previous value.
++  {
++    base::test::ScopedFeatureList scoped_feature_list;
++    scoped_feature_list.InitAndDisableFeature(
++        features::kGrantNotificationsToDSE);
++
++    ReinitializeService(false /* clear_pref */);
++
++    EXPECT_EQ(CONTENT_SETTING_ALLOW,
++              GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_GEOLOCATION));
++    EXPECT_EQ(
++        CONTENT_SETTING_ASK,
++        GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_NOTIFICATIONS));
++  }
++
++  // The setting should be restored correctly even if it was non-ask.
++  SetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_NOTIFICATIONS,
++                    CONTENT_SETTING_BLOCK);
++  ReinitializeService(true /* clear_pref */);
++
++  EXPECT_EQ(CONTENT_SETTING_BLOCK,
++            GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_NOTIFICATIONS));
++
++  {
++    base::test::ScopedFeatureList scoped_feature_list;
++    scoped_feature_list.InitAndDisableFeature(
++        features::kGrantNotificationsToDSE);
++
++    ReinitializeService(false /* clear_pref */);
++
++    EXPECT_EQ(CONTENT_SETTING_ALLOW,
++              GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_GEOLOCATION));
++    EXPECT_EQ(
++        CONTENT_SETTING_BLOCK,
++        GetContentSetting(kGoogleURL, CONTENT_SETTINGS_TYPE_NOTIFICATIONS));
++  }
++}
+diff --git a/chrome/browser/browsing_data/chrome_browsing_data_remover_delegate_unittest.cc b/chrome/browser/browsing_data/chrome_browsing_data_remover_delegate_unittest.cc
+index f3fbb4c8a7..9eaeacd362 100644
+--- a/chrome/browser/browsing_data/chrome_browsing_data_remover_delegate_unittest.cc
++++ b/chrome/browser/browsing_data/chrome_browsing_data_remover_delegate_unittest.cc
+@@ -2142,7 +2142,8 @@ TEST_F(ChromeBrowsingDataRemoverDelegateTest, RemoveContentSettings) {
+ 
+ #if defined(OS_ANDROID)
+   expect_geolocation_dse_origin = true;
+-  expect_notifications_dse_origin = true;
++  expect_notifications_dse_origin =
++      base::FeatureList::IsEnabled(features::kGrantNotificationsToDSE);
+ #endif
+ 
+   ContentSettingsForOneType host_settings;
+diff --git a/chrome/browser/flag-metadata.json b/chrome/browser/flag-metadata.json
+index 680b312bca..21bd8db0c4 100644
+--- a/chrome/browser/flag-metadata.json
++++ b/chrome/browser/flag-metadata.json
+@@ -2120,6 +2120,11 @@
+     "owners": [ "ioanap", "jdoerrie" ],
+     "expiry_milestone": 76
+   },
++  {
++    "name": "grant-notifications-to-dse",
++    "owners": [ "raymes" ],
++    "expiry_milestone": 76
++  },
+   {
+     "name": "handwriting-gesture",
+     "owners": [ "shend" ],
+diff --git a/chrome/browser/flag_descriptions.cc b/chrome/browser/flag_descriptions.cc
+index a0ed797a31..956b35e950 100644
+--- a/chrome/browser/flag_descriptions.cc
++++ b/chrome/browser/flag_descriptions.cc
+@@ -2389,6 +2389,12 @@ const char kForegroundNotificationManagerDescription[] =
+     "Enable foreground notification manager to handle foreground service and "
+     "notification.";
+ 
++const char kGrantNotificationsToDSEName[] =
++    "Grant notifications to the Default Search Engine";
++const char kGrantNotificationsToDSENameDescription[] =
++    "Automatically grant the notifications permission to the Default Search "
++    "Engine";
++
+ const char kHomePageButtonName[] = "Force Enable Home Page Button";
+ const char kHomePageButtonDescription[] = "Displays a home button if enabled.";
+ 
+diff --git a/chrome/browser/flag_descriptions.h b/chrome/browser/flag_descriptions.h
+index a0d046efae..ac6c434de9 100644
+--- a/chrome/browser/flag_descriptions.h
++++ b/chrome/browser/flag_descriptions.h
+@@ -1430,6 +1430,9 @@ extern const char kExploreSitesDescription[];
+ extern const char kForegroundNotificationManagerName[];
+ extern const char kForegroundNotificationManagerDescription[];
+ 
++extern const char kGrantNotificationsToDSEName[];
++extern const char kGrantNotificationsToDSENameDescription[];
++
+ extern const char kHomePageButtonName[];
+ extern const char kHomePageButtonDescription[];
+ 
+diff --git a/chrome/common/chrome_features.cc b/chrome/common/chrome_features.cc
+index 0bfcb822f2..6e1713a8f3 100644
+--- a/chrome/common/chrome_features.cc
++++ b/chrome/common/chrome_features.cc
+@@ -316,6 +316,11 @@ const base::Feature kGoogleBrandedContextMenu{
+     "GoogleBrandedContextMenu", base::FEATURE_DISABLED_BY_DEFAULT};
+ #endif  // !defined(OS_ANDROID) && defined(GOOGLE_CHROME_BUILD)
+ 
++#if defined(OS_ANDROID)
++const base::Feature kGrantNotificationsToDSE{"GrantNotificationsToDSE",
++                                             base::FEATURE_ENABLED_BY_DEFAULT};
++#endif  // defined(OS_ANDROID)
++
+ #if defined(OS_CHROMEOS)
+ // Enables or disables the Happiness Tracking System for the device.
+ const base::Feature kHappinessTrackingSystem{"HappinessTrackingSystem",
+diff --git a/chrome/common/chrome_features.h b/chrome/common/chrome_features.h
+index 0f5b0154bf..8694633039 100644
+--- a/chrome/common/chrome_features.h
++++ b/chrome/common/chrome_features.h
+@@ -199,6 +199,11 @@ COMPONENT_EXPORT(CHROME_FEATURES)
+ extern const base::Feature kGoogleBrandedContextMenu;
+ #endif
+ 
++#if defined(OS_ANDROID)
++COMPONENT_EXPORT(CHROME_FEATURES)
++extern const base::Feature kGrantNotificationsToDSE;
++#endif
++
+ #if defined(OS_CHROMEOS)
+ COMPONENT_EXPORT(CHROME_FEATURES)
+ extern const base::Feature kHappinessTrackingSystem;
+-- 
+2.21.0
+
