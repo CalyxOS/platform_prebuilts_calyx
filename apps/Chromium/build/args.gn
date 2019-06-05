@@ -4,8 +4,8 @@ target_os="android"
 target_cpu="arm64"
 
 android_channel="stable"
-android_default_version_name="74.0.3729.157"
-android_default_version_code="372915750"
+android_default_version_name="75.0.3770.67"
+android_default_version_code="377006750"
 
 is_clang=true
 is_debug=false
