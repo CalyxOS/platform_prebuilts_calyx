@@ -8,7 +8,9 @@ include $(BUILD_SYSTEM)/base_rules.mk
 $(LOCAL_BUILT_MODULE): $(LOCAL_PATH)/Android.mk
 $(LOCAL_BUILT_MODULE):
 	$(hide) mkdir -p $(PRODUCT_OUT)/$(TARGET_COPY_OUT_SYSTEM)/fdroid/calyx/repo
-	$(hide) $(ACP) prebuilts/calyx/fdroid/repo/index-v1.jar $(PRODUCT_OUT)/$(TARGET_COPY_OUT_SYSTEM)/fdroid/calyx/repo/index-v1.jar
+	$(hide) $(ACP) prebuilts/calyx/fdroid/repo/categories.txt $(PRODUCT_OUT)/$(TARGET_COPY_OUT_SYSTEM)/fdroid/calyx/repo/
+	$(hide) $(ACP) prebuilts/calyx/fdroid/repo/index* $(PRODUCT_OUT)/$(TARGET_COPY_OUT_SYSTEM)/fdroid/calyx/repo/
+	$(hide) $(ACP) -r prebuilts/calyx/fdroid/repo/icons* $(PRODUCT_OUT)/$(TARGET_COPY_OUT_SYSTEM)/fdroid/calyx/repo/
 	$(hide) touch $@
 
 include $(CLEAR_VARS)
