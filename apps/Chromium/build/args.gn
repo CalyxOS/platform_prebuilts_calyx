@@ -1,23 +1,20 @@
-# Build arguments go here.
-# See "gn args <out_dir> --list" for available build arguments.
-target_os="android"
-target_cpu="arm64"
+target_os = "android"
+target_cpu = "arm64"
 
-android_channel="stable"
-android_default_version_name="75.0.3770.67"
-android_default_version_code="377006750"
+android_channel = "stable"
+android_default_version_name = "76.0.3809.89"
+android_default_version_code = "380908950"
 
-is_clang=true
-is_debug=false
-is_official_build=true
-is_chrome_branded=false
-use_official_google_api_keys=false
-ffmpeg_branding="Chrome"
-proprietary_codecs=true
-enable_remoting=true
-is_component_build=false
-symbol_level=0
-enable_nacl=false
-remove_webcore_debug_symbols=true
+is_component_build = false
+is_debug = false
+is_official_build = true
+symbol_level = 0
+fieldtrial_testing_like_official_build = true
+
+# enable patented codecs
+ffmpeg_branding = "Chrome"
+proprietary_codecs = true
+
+enable_remoting = false
+enable_reporting = false
 enable_resource_whitelist_generation=false
-fieldtrial_testing_like_official_build=true

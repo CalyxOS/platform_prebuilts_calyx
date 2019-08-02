@@ -1,17 +1,17 @@
-From bc9b18d09ccf50759cb3649ee4cac9ed118d334a Mon Sep 17 00:00:00 2001
+From 344103665da5ab9eeecdc5f926cc576c928ca96f Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Tue, 6 Mar 2018 00:27:41 -0500
-Subject: [PATCH 07/13] disable showing popular sites by default
+Subject: [PATCH 17/37] disable showing popular sites by default
 
 ---
- components/ntp_tiles/constants.cc | 4 ++--
+ components/ntp_tiles/features.cc | 4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
-diff --git a/components/ntp_tiles/constants.cc b/components/ntp_tiles/constants.cc
-index b40488bcd0..3cfb203d06 100644
---- a/components/ntp_tiles/constants.cc
-+++ b/components/ntp_tiles/constants.cc
-@@ -12,7 +12,7 @@ namespace ntp_tiles {
+diff --git a/components/ntp_tiles/features.cc b/components/ntp_tiles/features.cc
+index 0ea51f0746e0..5fe7b5bbdfd4 100644
+--- a/components/ntp_tiles/features.cc
++++ b/components/ntp_tiles/features.cc
+@@ -12,13 +12,13 @@ namespace ntp_tiles {
  const char kPopularSitesFieldTrialName[] = "NTPPopularSites";
  
  const base::Feature kPopularSitesBakedInContentFeature{
@@ -20,14 +20,13 @@ index b40488bcd0..3cfb203d06 100644
  
  const base::Feature kNtpMostLikelyFaviconsFromServerFeature{
      "NTPMostLikelyFaviconsFromServer", base::FEATURE_ENABLED_BY_DEFAULT};
-@@ -21,6 +21,6 @@ const base::Feature kSiteExplorationUiFeature{
-     "SiteExplorationUi", base::FEATURE_DISABLED_BY_DEFAULT};
  
  const base::Feature kUsePopularSitesSuggestions{
 -    "UsePopularSitesSuggestions", base::FEATURE_ENABLED_BY_DEFAULT};
 +    "UsePopularSitesSuggestions", base::FEATURE_DISABLED_BY_DEFAULT};
  
- }  // namespace ntp_tiles
+ const base::Feature kDefaultSearchShortcut{"DefaultSearchShortcut",
+                                            base::FEATURE_DISABLED_BY_DEFAULT};
 -- 
-2.21.0
+2.22.0
 
