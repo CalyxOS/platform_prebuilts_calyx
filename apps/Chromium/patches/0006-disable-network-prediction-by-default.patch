@@ -1,14 +1,14 @@
-From 7df127531001b4de5624d0a5314d25f923ead440 Mon Sep 17 00:00:00 2001
+From caadd4c1f9b3f6a42e11692282efde8044b9b505 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Wed, 23 Nov 2016 08:31:44 -0500
-Subject: [PATCH 14/37] disable network prediction by default
+Subject: [PATCH 06/17] disable network prediction by default
 
 ---
  chrome/browser/net/prediction_options.h | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/chrome/browser/net/prediction_options.h b/chrome/browser/net/prediction_options.h
-index 651248390f50..4c55a198b4fe 100644
+index 651248390f..4c55a198b4 100644
 --- a/chrome/browser/net/prediction_options.h
 +++ b/chrome/browser/net/prediction_options.h
 @@ -23,7 +23,7 @@ enum NetworkPredictionOptions {
@@ -21,5 +21,5 @@ index 651248390f50..4c55a198b4fe 100644
  
  enum class NetworkPredictionStatus {
 -- 
-2.22.0
+2.23.0
 

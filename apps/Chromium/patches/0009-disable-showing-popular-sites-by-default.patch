@@ -1,14 +1,14 @@
-From 344103665da5ab9eeecdc5f926cc576c928ca96f Mon Sep 17 00:00:00 2001
+From 05e38c0c3f29f68cb9205b9da2030e4276d01e8c Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Tue, 6 Mar 2018 00:27:41 -0500
-Subject: [PATCH 17/37] disable showing popular sites by default
+Subject: [PATCH 09/17] disable showing popular sites by default
 
 ---
  components/ntp_tiles/features.cc | 4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/components/ntp_tiles/features.cc b/components/ntp_tiles/features.cc
-index 0ea51f0746e0..5fe7b5bbdfd4 100644
+index 0ea51f0746..5fe7b5bbdf 100644
 --- a/components/ntp_tiles/features.cc
 +++ b/components/ntp_tiles/features.cc
 @@ -12,13 +12,13 @@ namespace ntp_tiles {
@@ -28,5 +28,5 @@ index 0ea51f0746e0..5fe7b5bbdfd4 100644
  const base::Feature kDefaultSearchShortcut{"DefaultSearchShortcut",
                                             base::FEATURE_DISABLED_BY_DEFAULT};
 -- 
-2.22.0
+2.23.0
 

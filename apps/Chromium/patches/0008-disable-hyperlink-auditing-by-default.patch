@@ -1,14 +1,14 @@
-From 81b5466cf6bef4a7dbe121b4fec07e96e533892d Mon Sep 17 00:00:00 2001
+From 2fc802e81ca6cc9af6ee285db60701f807972086 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Sat, 26 Nov 2016 14:57:22 -0500
-Subject: [PATCH 16/37] disable hyperlink auditing by default
+Subject: [PATCH 08/17] disable hyperlink auditing by default
 
 ---
  chrome/browser/chrome_content_browser_client.cc | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/chrome/browser/chrome_content_browser_client.cc b/chrome/browser/chrome_content_browser_client.cc
-index 9ec73c5bb8fc..4c3f610b65b6 100644
+index 9ec73c5bb8..4c3f610b65 100644
 --- a/chrome/browser/chrome_content_browser_client.cc
 +++ b/chrome/browser/chrome_content_browser_client.cc
 @@ -1199,7 +1199,7 @@ void ChromeContentBrowserClient::RegisterLocalStatePrefs(
@@ -21,5 +21,5 @@ index 9ec73c5bb8fc..4c3f610b65b6 100644
    // Register user prefs for mapping SitePerProcess and IsolateOrigins in
    // user policy in addition to the same named ones in Local State (which are
 -- 
-2.22.0
+2.23.0
 
