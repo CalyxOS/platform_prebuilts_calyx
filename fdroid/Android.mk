@@ -1,3 +1,5 @@
+# Auto generated, do not edit.
+
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
@@ -8,19 +10,6 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_ETC)/org.fdroid.fdroid
 LOCAL_MODULE_STEM := additional_repos.xml
 LOCAL_SRC_FILES := additional_repos.xml
 include $(BUILD_PREBUILT)
-$(LOCAL_BUILT_MODULE): $(LOCAL_PATH)/Android.mk
-$(LOCAL_BUILT_MODULE): FDROID_REPO_SRC := prebuilts/calyx/fdroid/repo
-$(LOCAL_BUILT_MODULE): FDROID_REPO_DEST := $(PRODUCT_OUT)/$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo
-$(LOCAL_BUILT_MODULE):
-	$(hide) rm -rf $(FDROID_REPO_DEST)
-	$(hide) mkdir -p $(FDROID_REPO_DEST)
-	$(hide) $(ACP) $(FDROID_REPO_SRC)/categories.txt $(FDROID_REPO_DEST)/
-	$(hide) $(ACP) $(FDROID_REPO_SRC)/index* $(FDROID_REPO_DEST)/
-	$(hide) $(ACP) -r $(FDROID_REPO_SRC)/icons* $(FDROID_REPO_DEST)/
-	$(hide) rm -rf $(PRODUCT_OUT)/$(TARGET_COPY_OUT_SYSTEM)/fdroid/calyx
-	$(hide) mkdir -p $(PRODUCT_OUT)/$(TARGET_COPY_OUT_SYSTEM)/fdroid/calyx
-	$(hide) ln -sf /$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo $(PRODUCT_OUT)/$(TARGET_COPY_OUT_SYSTEM)/fdroid/calyx/repo
-	$(hide) touch $@
 
 include $(CLEAR_VARS)
 LOCAL_MODULE := AuroraStore
@@ -263,3 +252,4 @@ LOCAL_DEX_PREOPT := false
 LOCAL_NO_STANDARD_LIBRARIES := true
 LOCAL_REPLACE_PREBUILT_APK_INSTALLED := $(LOCAL_PATH)/repo/$(LOCAL_MODULE).apk
 include $(BUILD_PREBUILT)
+
