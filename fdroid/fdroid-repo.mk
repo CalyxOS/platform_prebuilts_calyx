@@ -169,13 +169,10 @@ PRODUCT_PACKAGES += \
     CalyxVPN \
     Conversations \
     DAVx5 \
-    DejaVuLocationService \
     DuckDuckGoPrivacyBrowser \
     K-9Mail \
     LocationPrivacy \
-    MozillaNlpBackend \
     MuPDFviewer \
-    NominatimNlpBackend \
     OONIProbe \
     OpenKeychain \
     Orbot \

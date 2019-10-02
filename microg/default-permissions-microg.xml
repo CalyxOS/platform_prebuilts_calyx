@@ -6,4 +6,11 @@
     <exception package="com.google.android.gms">
         <permission name="android.permission.FAKE_PACKAGE_SIGNATURE" fixed="true"/>
     </exception>
+    <exception package="org.fitchfamily.android.dejavu">
+        <permission name="android.permission.ACCESS_FINE_LOCATION" fixed="false"/>
+    </exception>
+    <exception package="org.microg.nlp.backend.ichnaea">
+        <permission name="android.permission.ACCESS_FINE_LOCATION" fixed="false"/>
+        <permission name="android.permission.READ_PHONE_STATE" fixed="false"/>
+    </exception>
 </exceptions>
