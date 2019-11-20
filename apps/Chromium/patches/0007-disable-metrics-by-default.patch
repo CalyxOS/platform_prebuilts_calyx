@@ -1,7 +1,7 @@
-From e49836bdeb0d8148d29ab05220cf37bb2a7ff21f Mon Sep 17 00:00:00 2001
+From 2b485e028d38db774899425bb98a4edcde4ab1de Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Thu, 24 Nov 2016 11:41:00 -0500
-Subject: [PATCH 07/17] disable metrics by default
+Subject: [PATCH 07/18] disable metrics by default
 
 ---
  .../chromium/chrome/browser/firstrun/FirstRunActivityBase.java  | 2 +-
@@ -21,5 +21,5 @@ index 9c69e1071c..70ef53e012 100644
      private boolean mNativeInitialized;
  
 -- 
-2.23.0
+2.24.0
 

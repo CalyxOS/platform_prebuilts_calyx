@@ -1,14 +1,14 @@
-From 559962e0b9b0b37219c14401aa5f9aef8d5ed602 Mon Sep 17 00:00:00 2001
+From 20f4cf7ea83a5583d7cd3bc34ed632a33a913315 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Wed, 23 Nov 2016 09:26:51 -0500
-Subject: [PATCH 05/17] disable contextual search by default
+Subject: [PATCH 05/18] disable contextual search by default
 
 ---
  chrome/browser/profiles/profile.cc | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/chrome/browser/profiles/profile.cc b/chrome/browser/profiles/profile.cc
-index 71d736c9ea..d3b1c8de29 100644
+index 56058d9ee4..3c2430d620 100644
 --- a/chrome/browser/profiles/profile.cc
 +++ b/chrome/browser/profiles/profile.cc
 @@ -145,7 +145,7 @@ void Profile::RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
@@ -21,5 +21,5 @@ index 71d736c9ea..d3b1c8de29 100644
  #endif  // defined(OS_ANDROID)
    registry->RegisterBooleanPref(prefs::kSessionExitedCleanly, true);
 -- 
-2.23.0
+2.24.0
 
