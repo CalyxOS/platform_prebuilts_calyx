@@ -8,16 +8,44 @@ LOCAL_MODULE_CLASS := APPS
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := Chromium
-LOCAL_SRC_FILES := Chromium/MonochromePublic.apk
-LOCAL_CERTIFICATE := $(DEFAULT_SYSTEM_DEV_CERTIFICATE)
+LOCAL_MODULE := TrichromeLibrary
+LOCAL_MODULE_CLASS := APPS
+LOCAL_PRODUCT_MODULE := true
+LOCAL_CERTIFICATE := PRESIGNED
+LOCAL_MULTILIB := both
+LOCAL_MODULE_TARGET_ARCH := arm64
+my_src_arch := $(call get-prebuilt-src-arch,$(LOCAL_MODULE_TARGET_ARCH))
+LOCAL_SRC_FILES := Chromium/$(my_src_arch)/TrichromeLibrary.apk
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := TrichromeWebView
+LOCAL_MODULE_CLASS := APPS
+LOCAL_PRODUCT_MODULE := true
+LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MULTILIB := both
 LOCAL_REQUIRED_MODULES := \
         libwebviewchromium_loader \
-        libwebviewchromium_plat_support
+        libwebviewchromium_plat_support \
+        TrichromeLibrary
+LOCAL_OVERRIDES_PACKAGES := webview
 LOCAL_MODULE_TARGET_ARCH := arm64
+my_src_arch := $(call get-prebuilt-src-arch,$(LOCAL_MODULE_TARGET_ARCH))
+LOCAL_SRC_FILES := Chromium/$(my_src_arch)/TrichromeWebView.apk
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := TrichromeChrome
 LOCAL_MODULE_CLASS := APPS
+LOCAL_PRODUCT_MODULE := true
+LOCAL_CERTIFICATE := PRESIGNED
+LOCAL_MULTILIB := both
+LOCAL_REQUIRED_MODULES := \
+        TrichromeLibrary
 LOCAL_OVERRIDES_PACKAGES := Browser2
+LOCAL_MODULE_TARGET_ARCH := arm64
+my_src_arch := $(call get-prebuilt-src-arch,$(LOCAL_MODULE_TARGET_ARCH))
+LOCAL_SRC_FILES := Chromium/$(my_src_arch)/TrichromeChrome.apk
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
