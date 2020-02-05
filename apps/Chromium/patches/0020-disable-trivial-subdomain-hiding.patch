@@ -1,0 +1,26 @@
+From 4e63640d1d7870c55890df86196b6b08c2a9db1c Mon Sep 17 00:00:00 2001
+From: JTL <jtl@teamclassified.ca>
+Date: Sat, 21 Dec 2019 04:04:24 +0000
+Subject: [PATCH 20/21] disable trivial subdomain hiding
+
+---
+ components/url_formatter/url_formatter.cc | 3 +--
+ 1 file changed, 1 insertion(+), 2 deletions(-)
+
+diff --git a/components/url_formatter/url_formatter.cc b/components/url_formatter/url_formatter.cc
+index 58cadb980b..afae1ebcda 100644
+--- a/components/url_formatter/url_formatter.cc
++++ b/components/url_formatter/url_formatter.cc
+@@ -586,8 +586,7 @@ base::string16 FormatUrlWithAdjustments(
+     *prefix_end = static_cast<size_t>(url_string.length());
+ 
+   // Host.
+-  bool trim_trivial_subdomains =
+-      (format_types & kFormatUrlOmitTrivialSubdomains) != 0;
++  bool trim_trivial_subdomains = false;
+   AppendFormattedComponent(spec, parsed.host,
+                            HostComponentTransform(trim_trivial_subdomains),
+                            &url_string, &new_parsed->host, adjustments);
+-- 
+2.25.0
+

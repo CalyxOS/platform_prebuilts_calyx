@@ -1,17 +1,17 @@
-From f06631903eefc6e5955aabe50b5e9cf88276c9fa Mon Sep 17 00:00:00 2001
+From 04b2541a401f7f3a76b49880d4dbd0cf1efa7bad Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Sun, 6 Aug 2017 12:45:14 -0400
-Subject: [PATCH 01/18] use Chromium branding in more places
+Subject: [PATCH 01/21] use Chromium branding in more places
 
 ---
- chrome/android/java/strings/android_chrome_strings.grd | 4 ++--
+ chrome/browser/ui/android/strings/android_chrome_strings.grd | 4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
-diff --git a/chrome/android/java/strings/android_chrome_strings.grd b/chrome/android/java/strings/android_chrome_strings.grd
-index 1206ac59b4..bdc7a0ed63 100644
---- a/chrome/android/java/strings/android_chrome_strings.grd
-+++ b/chrome/android/java/strings/android_chrome_strings.grd
-@@ -1481,7 +1481,7 @@ Your Google account may have other forms of browsing history like searches and a
+diff --git a/chrome/browser/ui/android/strings/android_chrome_strings.grd b/chrome/browser/ui/android/strings/android_chrome_strings.grd
+index fa06cd7dab..536603ea7a 100644
+--- a/chrome/browser/ui/android/strings/android_chrome_strings.grd
++++ b/chrome/browser/ui/android/strings/android_chrome_strings.grd
+@@ -1496,7 +1496,7 @@ Your Google account may have other forms of browsing history like searches and a
  
        <!-- About Chrome preferences -->
        <message name="IDS_PREFS_ABOUT_CHROME" desc="Title for the About Chrome page. [CHAR-LIMIT=32]">
@@ -20,7 +20,7 @@ index 1206ac59b4..bdc7a0ed63 100644
        </message>
        <message name="IDS_LEGAL_INFORMATION_SUMMARY" desc="Summary for legal information" meaning="Android">
          Copyright <ph name="year">%1$d<ex>2014</ex></ph> Google LLC. All rights reserved.
-@@ -1537,7 +1537,7 @@ Your Google account may have other forms of browsing history like searches and a
+@@ -1552,7 +1552,7 @@ Your Google account may have other forms of browsing history like searches and a
        </message>
  
        <message name="IDS_POWERED_BY_CHROME_MESSAGE" desc="A message indicating that the current page is running in Chrome.">
@@ -30,5 +30,5 @@ index 1206ac59b4..bdc7a0ed63 100644
  
        <!-- Sync strings in account management dialog -->
 -- 
-2.24.0
+2.25.0
 

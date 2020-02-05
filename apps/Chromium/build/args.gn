@@ -2,14 +2,16 @@ target_os = "android"
 target_cpu = "arm64"
 
 android_channel = "stable"
-android_default_version_name = "78.0.3904.108"
-android_default_version_code = "390410850"
+android_default_version_name = "80.0.3987.87"
+android_default_version_code = "398708700"
 
 is_component_build = false
 is_debug = false
 is_official_build = true
 symbol_level = 0
+blink_symbol_level = 0
 fieldtrial_testing_like_official_build = true
+use_official_google_api_keys = false
 
 # enable patented codecs
 ffmpeg_branding = "Chrome"

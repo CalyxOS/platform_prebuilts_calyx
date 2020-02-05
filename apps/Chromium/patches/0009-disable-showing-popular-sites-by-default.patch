@@ -1,17 +1,17 @@
-From 1716f2aedd635b24adc6dceda91c2f3790d3d816 Mon Sep 17 00:00:00 2001
+From 665d0265ebeecafc2f030aefca6e6af6a782030f Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Tue, 6 Mar 2018 00:27:41 -0500
-Subject: [PATCH 09/18] disable showing popular sites by default
+Subject: [PATCH 09/21] disable showing popular sites by default
 
 ---
  components/ntp_tiles/features.cc | 4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/components/ntp_tiles/features.cc b/components/ntp_tiles/features.cc
-index a5baa537fa..0ba16de13c 100644
+index 6096def69b..97ca547cdb 100644
 --- a/components/ntp_tiles/features.cc
 +++ b/components/ntp_tiles/features.cc
-@@ -12,12 +12,12 @@ namespace ntp_tiles {
+@@ -13,13 +13,13 @@ namespace ntp_tiles {
  const char kPopularSitesFieldTrialName[] = "NTPPopularSites";
  
  const base::Feature kPopularSitesBakedInContentFeature{
@@ -25,7 +25,8 @@ index a5baa537fa..0ba16de13c 100644
 -    "UsePopularSitesSuggestions", base::FEATURE_ENABLED_BY_DEFAULT};
 +    "UsePopularSitesSuggestions", base::FEATURE_DISABLED_BY_DEFAULT};
  
- }  // namespace ntp_tiles
+ const base::FeatureState kDisplaySuggestionsServiceTilesDefaultState =
+ #if defined(OS_ANDROID) || defined(OS_IOS)
 -- 
-2.24.0
+2.25.0
 

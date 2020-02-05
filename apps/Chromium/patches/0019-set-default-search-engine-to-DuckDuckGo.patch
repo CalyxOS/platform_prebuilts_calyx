@@ -1,17 +1,17 @@
-From 0c91d1d58f66823a4fbabb6a5463462503f0f252 Mon Sep 17 00:00:00 2001
+From b23b5d11a0e9174765560676875d6cc5328b53ec Mon Sep 17 00:00:00 2001
 From: Zoraver Kang <zkang@wpi.edu>
 Date: Sat, 17 Aug 2019 15:53:50 -0400
-Subject: [PATCH 18/18] set default search engine to DuckDuckGo
+Subject: [PATCH 19/21] set default search engine to DuckDuckGo
 
 ---
  components/search_engines/template_url_prepopulate_data.cc | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/components/search_engines/template_url_prepopulate_data.cc b/components/search_engines/template_url_prepopulate_data.cc
-index 5fd11a9daa..70d3b24b75 100644
+index afd8d81a17..e4a2960869 100644
 --- a/components/search_engines/template_url_prepopulate_data.cc
 +++ b/components/search_engines/template_url_prepopulate_data.cc
-@@ -1370,7 +1370,7 @@ std::vector<std::unique_ptr<TemplateURLData>> GetPrepopulatedEngines(
+@@ -1280,7 +1280,7 @@ std::vector<std::unique_ptr<TemplateURLData>> GetPrepopulatedEngines(
    if (default_search_provider_index) {
      const auto itr = std::find_if(
          t_urls.begin(), t_urls.end(),
@@ -21,5 +21,5 @@ index 5fd11a9daa..70d3b24b75 100644
          itr == t_urls.end() ? 0 : std::distance(t_urls.begin(), itr);
    }
 -- 
-2.24.0
+2.25.0
 
