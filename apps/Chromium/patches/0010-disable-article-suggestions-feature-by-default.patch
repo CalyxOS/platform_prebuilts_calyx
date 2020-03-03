@@ -1,7 +1,7 @@
-From fcf7a62e447b7a3754a191e2edc6fcc98742c6eb Mon Sep 17 00:00:00 2001
+From 63d5d3a04f5dbc114cb593e489e6a3f13e966512 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Thu, 8 Mar 2018 22:43:12 -0500
-Subject: [PATCH 10/21] disable article suggestions feature by default
+Subject: [PATCH 10/22] disable article suggestions feature by default
 
 ---
  components/ntp_snippets/features.cc                           | 2 +-
@@ -37,5 +37,5 @@ index 6d2c34d2a7..f002d0c033 100644
  
  void RemoteSuggestionsStatusServiceImpl::Init(
 -- 
-2.25.0
+2.25.1
 

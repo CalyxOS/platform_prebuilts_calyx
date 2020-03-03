@@ -1,7 +1,7 @@
-From 9ec69710d9c11299d91546a722d94efa2a22475b Mon Sep 17 00:00:00 2001
+From b2864a833a9fdf39b58e7f1eebf36ec3402cd102 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Tue, 25 Dec 2018 16:19:51 -0500
-Subject: [PATCH 03/21] disable seed-based field trials
+Subject: [PATCH 03/22] disable seed-based field trials
 
 ---
  components/variations/service/variations_field_trial_creator.cc | 2 ++
@@ -23,5 +23,5 @@ index e9bb5a78a5..3cb9a5a50e 100644
  
    platform_field_trials->SetupFeatureControllingFieldTrials(used_seed,
 -- 
-2.25.0
+2.25.1
 

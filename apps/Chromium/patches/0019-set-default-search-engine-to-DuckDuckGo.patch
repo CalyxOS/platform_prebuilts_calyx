@@ -1,7 +1,7 @@
-From b23b5d11a0e9174765560676875d6cc5328b53ec Mon Sep 17 00:00:00 2001
+From fe2abbe1d0f0cf7081277788494202580e76e08d Mon Sep 17 00:00:00 2001
 From: Zoraver Kang <zkang@wpi.edu>
 Date: Sat, 17 Aug 2019 15:53:50 -0400
-Subject: [PATCH 19/21] set default search engine to DuckDuckGo
+Subject: [PATCH 19/22] set default search engine to DuckDuckGo
 
 ---
  components/search_engines/template_url_prepopulate_data.cc | 2 +-
@@ -21,5 +21,5 @@ index afd8d81a17..e4a2960869 100644
          itr == t_urls.end() ? 0 : std::distance(t_urls.begin(), itr);
    }
 -- 
-2.25.0
+2.25.1
 

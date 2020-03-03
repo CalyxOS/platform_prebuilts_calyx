@@ -1,7 +1,7 @@
-From 38980eaf8cfdf7e8a6d56a2774395b7b63b06533 Mon Sep 17 00:00:00 2001
+From 83640e04121ab2b967e558b633fbb0dde016aa22 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Fri, 12 Jul 2019 05:22:11 -0400
-Subject: [PATCH 16/21] disable safe browsing reporting opt-in by default
+Subject: [PATCH 16/22] disable safe browsing reporting opt-in by default
 
 ---
  components/safe_browsing/common/safe_browsing_prefs.cc | 2 +-
@@ -21,5 +21,5 @@ index 6e5781005c..b7a7797a03 100644
        prefs::kSafeBrowsingEnabled, true,
        user_prefs::PrefRegistrySyncable::SYNCABLE_PREF);
 -- 
-2.25.0
+2.25.1
 

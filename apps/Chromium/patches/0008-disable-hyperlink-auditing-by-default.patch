@@ -1,7 +1,7 @@
-From f4d8184f86bc042b44c6f0fe1a8bba147d94b375 Mon Sep 17 00:00:00 2001
+From 163953efaac2fdc5ac24a6ab9b795bb2b5cec5d1 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Sat, 26 Nov 2016 14:57:22 -0500
-Subject: [PATCH 08/21] disable hyperlink auditing by default
+Subject: [PATCH 08/22] disable hyperlink auditing by default
 
 ---
  chrome/browser/chrome_content_browser_client.cc | 2 +-
@@ -21,5 +21,5 @@ index 5cdfec3a83..d356e4f381 100644
    // Register user prefs for mapping SitePerProcess and IsolateOrigins in
    // user policy in addition to the same named ones in Local State (which are
 -- 
-2.25.0
+2.25.1
 

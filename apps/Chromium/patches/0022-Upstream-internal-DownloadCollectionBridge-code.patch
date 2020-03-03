@@ -1,7 +1,7 @@
 From 8d0811b35176db62654e534598985bd94cad1a90 Mon Sep 17 00:00:00 2001
 From: Min Qin <qinmin@chromium.org>
 Date: Wed, 26 Feb 2020 15:19:59 -0800
-Subject: [PATCH] Upstream internal DownloadCollectionBridge code
+Subject: [PATCH 22/22] Upstream internal DownloadCollectionBridge code
 
 This will allow download in public chromium build to work on Q with MediaStore.
 

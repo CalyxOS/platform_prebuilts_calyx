@@ -1,7 +1,7 @@
-From d32f555714cfb12a273f78203b8a14d99294caea Mon Sep 17 00:00:00 2001
+From 571a591c18d1d63533a794c68dc2e57cdc01d470 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Fri, 12 Jul 2019 04:23:18 -0400
-Subject: [PATCH 15/21] disable browser sign in feature by default
+Subject: [PATCH 15/22] disable browser sign in feature by default
 
 ---
  .../signin/internal/identity_manager/primary_account_manager.cc | 2 +-
@@ -21,5 +21,5 @@ index aebcdb1d75..96bf00085f 100644
  }
  
 -- 
-2.25.0
+2.25.1
 

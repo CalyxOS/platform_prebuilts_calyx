@@ -1,7 +1,7 @@
-From 04b2541a401f7f3a76b49880d4dbd0cf1efa7bad Mon Sep 17 00:00:00 2001
+From fc9a25d696a46154301f4fde61f31c13c05899a6 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Sun, 6 Aug 2017 12:45:14 -0400
-Subject: [PATCH 01/21] use Chromium branding in more places
+Subject: [PATCH 01/22] use Chromium branding in more places
 
 ---
  chrome/browser/ui/android/strings/android_chrome_strings.grd | 4 ++--
@@ -30,5 +30,5 @@ index fa06cd7dab..536603ea7a 100644
  
        <!-- Sync strings in account management dialog -->
 -- 
-2.25.0
+2.25.1
 

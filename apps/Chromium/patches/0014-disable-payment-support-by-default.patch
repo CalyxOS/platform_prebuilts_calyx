@@ -1,7 +1,7 @@
-From af0f6620189dabb46c7d9453651cc23b2824ac41 Mon Sep 17 00:00:00 2001
+From 15e5995598025daae8c4a8fd5ad30da1c600f3c2 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Tue, 18 Jun 2019 22:28:53 -0400
-Subject: [PATCH 14/21] disable payment support by default
+Subject: [PATCH 14/22] disable payment support by default
 
 ---
  components/payments/core/payment_prefs.cc | 2 +-
@@ -21,5 +21,5 @@ index 9590d9494e..787ff68af1 100644
  }
  
 -- 
-2.25.0
+2.25.1
 

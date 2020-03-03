@@ -1,7 +1,7 @@
-From 665d0265ebeecafc2f030aefca6e6af6a782030f Mon Sep 17 00:00:00 2001
+From 128507f236226284b9d57f337d7f8da80da4945a Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Tue, 6 Mar 2018 00:27:41 -0500
-Subject: [PATCH 09/21] disable showing popular sites by default
+Subject: [PATCH 09/22] disable showing popular sites by default
 
 ---
  components/ntp_tiles/features.cc | 4 ++--
@@ -28,5 +28,5 @@ index 6096def69b..97ca547cdb 100644
  const base::FeatureState kDisplaySuggestionsServiceTilesDefaultState =
  #if defined(OS_ANDROID) || defined(OS_IOS)
 -- 
-2.25.0
+2.25.1
 

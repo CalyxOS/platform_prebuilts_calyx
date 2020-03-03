@@ -1,7 +1,7 @@
-From 394785d3637f722d8193171c3399cf05d243ea6a Mon Sep 17 00:00:00 2001
+From 21953478f7dd72fb85a1ded942ec833cd2383951 Mon Sep 17 00:00:00 2001
 From: Chirayu Desai <chirayudesai1@gmail.com>
 Date: Sat, 8 Feb 2020 01:21:14 +0530
-Subject: [PATCH 21/21] Disable data reduction proxy promo
+Subject: [PATCH 21/22] Disable data reduction proxy promo
 
 ---
  .../net/spdyproxy/DataReductionProxySettings.java      | 10 ++++++----
@@ -33,5 +33,5 @@ index 574b56c5d4..050674cd6e 100644
  
      /** Returns true if the snackbar promo is allowed to be shown. */
 -- 
-2.25.0
+2.25.1
 
