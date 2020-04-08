@@ -1,17 +1,17 @@
-From fd7863db7b31d5867c5589008b3fa98dd14ce421 Mon Sep 17 00:00:00 2001
+From 021e64762c582c564181590fa1bc06d6e2f145bd Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Sun, 16 Jun 2019 15:57:29 -0400
-Subject: [PATCH 12/22] disable sensors access by default
+Subject: [PATCH 13/22] disable sensors access by default
 
 ---
  .../content_settings/core/browser/content_settings_registry.cc  | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/components/content_settings/core/browser/content_settings_registry.cc b/components/content_settings/core/browser/content_settings_registry.cc
-index 63282bda62..922b681985 100644
+index be41b0fe2d4f..50b1356a9f72 100644
 --- a/components/content_settings/core/browser/content_settings_registry.cc
 +++ b/components/content_settings/core/browser/content_settings_registry.cc
-@@ -412,7 +412,7 @@ void ContentSettingsRegistry::Init() {
+@@ -417,7 +417,7 @@ void ContentSettingsRegistry::Init() {
    // TODO(crbug.com/904439): Update this to "SECURE_ONLY" once
    // DeviceOrientationEvents and DeviceMotionEvents are only fired in secure
    // contexts.
@@ -21,5 +21,5 @@ index 63282bda62..922b681985 100644
             ValidSettings(CONTENT_SETTING_ALLOW, CONTENT_SETTING_BLOCK),
             WebsiteSettingsInfo::SINGLE_ORIGIN_ONLY_SCOPE,
 -- 
-2.25.1
+2.20.1
 
