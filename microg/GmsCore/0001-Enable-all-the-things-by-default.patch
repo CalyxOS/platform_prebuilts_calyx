@@ -1,4 +1,4 @@
-From 823e11eabd7a89770edf7264be35d7acb994d2c2 Mon Sep 17 00:00:00 2001
+From efe9b9c95be09c8a683b1e12cc0aa54c69ec0b30 Mon Sep 17 00:00:00 2001
 From: Chirayu Desai <chirayudesai1@gmail.com>
 Date: Fri, 15 Mar 2019 19:38:38 +0530
 Subject: [PATCH] Enable all the things by default
@@ -33,33 +33,33 @@ index 4b67bdd564..b8cfc399cc 100644
          List<CheckinClient.Account> accounts = new ArrayList<CheckinClient.Account>();
          AccountManager accountManager = AccountManager.get(context);
 diff --git a/play-services-core/src/main/java/org/microg/gms/checkin/CheckinService.java b/play-services-core/src/main/java/org/microg/gms/checkin/CheckinService.java
-index 9fc69307da..a7f3371537 100644
+index 009d9d44a0..68910851aa 100644
 --- a/play-services-core/src/main/java/org/microg/gms/checkin/CheckinService.java
 +++ b/play-services-core/src/main/java/org/microg/gms/checkin/CheckinService.java
-@@ -55,7 +55,7 @@ public class CheckinService extends IntentService {
-     @Override
+@@ -57,7 +57,7 @@ public class CheckinService extends IntentService {
      protected void onHandleIntent(Intent intent) {
          try {
+             ForegroundServiceContext.completeForegroundService(this, intent, TAG);
 -            if (PreferenceManager.getDefaultSharedPreferences(this).getBoolean(PREF_ENABLE_CHECKIN, false)) {
 +            if (PreferenceManager.getDefaultSharedPreferences(this).getBoolean(PREF_ENABLE_CHECKIN, true)) {
                  LastCheckinInfo info = CheckinManager.checkin(this, intent.getBooleanExtra(EXTRA_FORCE_CHECKIN, false));
                  if (info != null) {
                      Log.d(TAG, "Checked in as " + Long.toHexString(info.androidId));
 diff --git a/play-services-core/src/main/java/org/microg/gms/checkin/TriggerReceiver.java b/play-services-core/src/main/java/org/microg/gms/checkin/TriggerReceiver.java
-index fbb8aaca37..847d229952 100644
+index 08df8cdb91..cdcc302bd3 100644
 --- a/play-services-core/src/main/java/org/microg/gms/checkin/TriggerReceiver.java
 +++ b/play-services-core/src/main/java/org/microg/gms/checkin/TriggerReceiver.java
-@@ -34,7 +34,7 @@ public class TriggerReceiver extends WakefulBroadcastReceiver {
-         boolean force = "android.provider.Telephony.SECRET_CODE".equals(intent.getAction());
-         ConnectivityManager cm = (ConnectivityManager) context.getSystemService(Context.CONNECTIVITY_SERVICE);
+@@ -39,7 +39,7 @@ public class TriggerReceiver extends WakefulBroadcastReceiver {
+             boolean force = "android.provider.Telephony.SECRET_CODE".equals(intent.getAction());
+             ConnectivityManager cm = (ConnectivityManager) context.getSystemService(Context.CONNECTIVITY_SERVICE);
  
--        if (PreferenceManager.getDefaultSharedPreferences(context).getBoolean(PREF_ENABLE_CHECKIN, false) || force) {
-+        if (PreferenceManager.getDefaultSharedPreferences(context).getBoolean(PREF_ENABLE_CHECKIN, true) || force) {
-             if (ConnectivityManager.CONNECTIVITY_ACTION.equals(intent.getAction()) &&
-                     LastCheckinInfo.read(context).lastCheckin > System.currentTimeMillis() - REGULAR_CHECKIN_INTERVAL) {
-                 return;
+-            if (PreferenceManager.getDefaultSharedPreferences(context).getBoolean(PREF_ENABLE_CHECKIN, false) || force) {
++            if (PreferenceManager.getDefaultSharedPreferences(context).getBoolean(PREF_ENABLE_CHECKIN, true) || force) {
+                 if (ConnectivityManager.CONNECTIVITY_ACTION.equals(intent.getAction()) &&
+                         LastCheckinInfo.read(context).lastCheckin > System.currentTimeMillis() - REGULAR_CHECKIN_INTERVAL) {
+                     return;
 diff --git a/play-services-core/src/main/java/org/microg/gms/gcm/GcmPrefs.java b/play-services-core/src/main/java/org/microg/gms/gcm/GcmPrefs.java
-index d0cc000f95..5f8b9feb7f 100644
+index 30a9570349..cb1363651f 100644
 --- a/play-services-core/src/main/java/org/microg/gms/gcm/GcmPrefs.java
 +++ b/play-services-core/src/main/java/org/microg/gms/gcm/GcmPrefs.java
 @@ -83,7 +83,7 @@ public class GcmPrefs implements SharedPreferences.OnSharedPreferenceChangeListe
@@ -113,5 +113,5 @@ index 0ff66731b2..27b5548325 100644
          }
      }
 -- 
-2.23.0
+2.26.2
 
