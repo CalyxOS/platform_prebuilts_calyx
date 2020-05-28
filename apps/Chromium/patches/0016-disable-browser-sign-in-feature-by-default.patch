@@ -1,7 +1,7 @@
-From 05aece2d5aa4f787064814b6a4304aef1cdb6c3b Mon Sep 17 00:00:00 2001
+From cb8d141565fea1dc265e58ac351d40f7cefc545a Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Fri, 12 Jul 2019 04:23:18 -0400
-Subject: [PATCH 16/22] disable browser sign in feature by default
+Subject: [PATCH 16/20] disable browser sign in feature by default
 
 ---
  chrome/browser/signin/account_consistency_mode_manager.cc       | 2 +-
@@ -9,10 +9,10 @@ Subject: [PATCH 16/22] disable browser sign in feature by default
  2 files changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/chrome/browser/signin/account_consistency_mode_manager.cc b/chrome/browser/signin/account_consistency_mode_manager.cc
-index e1e53d483a34..ac67b9fd6c34 100644
+index 50ad9257b9..f037805b05 100644
 --- a/chrome/browser/signin/account_consistency_mode_manager.cc
 +++ b/chrome/browser/signin/account_consistency_mode_manager.cc
-@@ -134,7 +134,7 @@ void AccountConsistencyModeManager::RegisterProfilePrefs(
+@@ -101,7 +101,7 @@ void AccountConsistencyModeManager::RegisterProfilePrefs(
    registry->RegisterBooleanPref(prefs::kAccountConsistencyMirrorRequired,
                                  false);
  #endif
@@ -22,7 +22,7 @@ index e1e53d483a34..ac67b9fd6c34 100644
  
  // static
 diff --git a/components/signin/internal/identity_manager/primary_account_manager.cc b/components/signin/internal/identity_manager/primary_account_manager.cc
-index aebcdb1d75a1..96bf00085f9c 100644
+index 3c80d8d09c..0d8517b2a1 100644
 --- a/components/signin/internal/identity_manager/primary_account_manager.cc
 +++ b/components/signin/internal/identity_manager/primary_account_manager.cc
 @@ -56,7 +56,7 @@ void PrimaryAccountManager::RegisterProfilePrefs(PrefRegistrySimple* registry) {
@@ -35,5 +35,5 @@ index aebcdb1d75a1..96bf00085f9c 100644
  }
  
 -- 
-2.20.1
+2.26.2
 

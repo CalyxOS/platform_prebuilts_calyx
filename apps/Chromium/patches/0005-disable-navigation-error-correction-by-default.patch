@@ -1,14 +1,14 @@
-From 878ecb9f23b91a3bc362e13a00765c01976699a1 Mon Sep 17 00:00:00 2001
+From 04a76a0f14f48eefc7a5cf6332f4687dd08518cb Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Wed, 23 Nov 2016 08:29:58 -0500
-Subject: [PATCH 05/22] disable navigation error correction by default
+Subject: [PATCH 05/20] disable navigation error correction by default
 
 ---
  chrome/browser/ui/navigation_correction_tab_observer.cc | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/chrome/browser/ui/navigation_correction_tab_observer.cc b/chrome/browser/ui/navigation_correction_tab_observer.cc
-index b3e3237e667c..4a85d5f6e63c 100644
+index b3e3237e66..4a85d5f6e6 100644
 --- a/chrome/browser/ui/navigation_correction_tab_observer.cc
 +++ b/chrome/browser/ui/navigation_correction_tab_observer.cc
 @@ -59,7 +59,7 @@ void NavigationCorrectionTabObserver::SetAllowEnableCorrectionsForTesting(
@@ -21,5 +21,5 @@ index b3e3237e667c..4a85d5f6e63c 100644
  }
  
 -- 
-2.20.1
+2.26.2
 

@@ -1,17 +1,17 @@
-From 0378dca5cf151c08ac9dd6b078c1c20d74240116 Mon Sep 17 00:00:00 2001
+From 7314365fbdb195aaeb48e5efbfc4a280bf9ade51 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Fri, 12 Jul 2019 05:22:11 -0400
-Subject: [PATCH 17/22] disable safe browsing reporting opt-in by default
+Subject: [PATCH 17/20] disable safe browsing reporting opt-in by default
 
 ---
  components/safe_browsing/core/common/safe_browsing_prefs.cc | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/components/safe_browsing/core/common/safe_browsing_prefs.cc b/components/safe_browsing/core/common/safe_browsing_prefs.cc
-index 5005c7bd82a3..d4fc39e53234 100644
+index dda2451edf..ff50e3a3dc 100644
 --- a/components/safe_browsing/core/common/safe_browsing_prefs.cc
 +++ b/components/safe_browsing/core/common/safe_browsing_prefs.cc
-@@ -175,7 +175,7 @@ void RegisterProfilePrefs(PrefRegistrySimple* registry) {
+@@ -198,7 +198,7 @@ void RegisterProfilePrefs(PrefRegistrySimple* registry) {
    registry->RegisterBooleanPref(
        prefs::kSafeBrowsingSawInterstitialScoutReporting, false);
    registry->RegisterBooleanPref(
@@ -21,5 +21,5 @@ index 5005c7bd82a3..d4fc39e53234 100644
        prefs::kSafeBrowsingEnabled, true,
        user_prefs::PrefRegistrySyncable::SYNCABLE_PREF);
 -- 
-2.20.1
+2.26.2
 
