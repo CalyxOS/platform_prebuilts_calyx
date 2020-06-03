@@ -16,7 +16,7 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-120/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.openobservatory.ooniprobe.59.png \
     prebuilts/calyx/fdroid/repo/icons-120/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.secuso.privacyfriendlyweather.6.png \
     prebuilts/calyx/fdroid/repo/icons-120/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.sufficientlysecure.keychain.55000.png \
-    prebuilts/calyx/fdroid/repo/icons-120/org.thoughtcrime.securesms.6305.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.thoughtcrime.securesms.6305.png \
+    prebuilts/calyx/fdroid/repo/icons-120/org.thoughtcrime.securesms.6400.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.thoughtcrime.securesms.6400.png \
     prebuilts/calyx/fdroid/repo/icons-120/org.torproject.android.1630200102.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.torproject.android.1630200102.png \
     prebuilts/calyx/fdroid/repo/icons-120/org.torproject.torbrowser.2015690715.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.torproject.torbrowser.2015690715.png \
     prebuilts/calyx/fdroid/repo/icons-120/se.leap.riseupvpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/se.leap.riseupvpn.147.png \
@@ -34,7 +34,7 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-160/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.openobservatory.ooniprobe.59.png \
     prebuilts/calyx/fdroid/repo/icons-160/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.secuso.privacyfriendlyweather.6.png \
     prebuilts/calyx/fdroid/repo/icons-160/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.sufficientlysecure.keychain.55000.png \
-    prebuilts/calyx/fdroid/repo/icons-160/org.thoughtcrime.securesms.6305.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.thoughtcrime.securesms.6305.png \
+    prebuilts/calyx/fdroid/repo/icons-160/org.thoughtcrime.securesms.6400.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.thoughtcrime.securesms.6400.png \
     prebuilts/calyx/fdroid/repo/icons-160/org.torproject.android.1630200102.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.torproject.android.1630200102.png \
     prebuilts/calyx/fdroid/repo/icons-160/org.torproject.torbrowser.2015690715.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.torproject.torbrowser.2015690715.png \
     prebuilts/calyx/fdroid/repo/icons-160/se.leap.riseupvpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/se.leap.riseupvpn.147.png \
@@ -52,7 +52,7 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-240/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.openobservatory.ooniprobe.59.png \
     prebuilts/calyx/fdroid/repo/icons-240/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.secuso.privacyfriendlyweather.6.png \
     prebuilts/calyx/fdroid/repo/icons-240/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.sufficientlysecure.keychain.55000.png \
-    prebuilts/calyx/fdroid/repo/icons-240/org.thoughtcrime.securesms.6305.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.thoughtcrime.securesms.6305.png \
+    prebuilts/calyx/fdroid/repo/icons-240/org.thoughtcrime.securesms.6400.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.thoughtcrime.securesms.6400.png \
     prebuilts/calyx/fdroid/repo/icons-240/org.torproject.android.1630200102.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.torproject.android.1630200102.png \
     prebuilts/calyx/fdroid/repo/icons-240/org.torproject.torbrowser.2015690715.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.torproject.torbrowser.2015690715.png \
     prebuilts/calyx/fdroid/repo/icons-240/se.leap.riseupvpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/se.leap.riseupvpn.147.png \
@@ -70,7 +70,7 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-320/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.openobservatory.ooniprobe.59.png \
     prebuilts/calyx/fdroid/repo/icons-320/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.secuso.privacyfriendlyweather.6.png \
     prebuilts/calyx/fdroid/repo/icons-320/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.sufficientlysecure.keychain.55000.png \
-    prebuilts/calyx/fdroid/repo/icons-320/org.thoughtcrime.securesms.6305.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.thoughtcrime.securesms.6305.png \
+    prebuilts/calyx/fdroid/repo/icons-320/org.thoughtcrime.securesms.6400.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.thoughtcrime.securesms.6400.png \
     prebuilts/calyx/fdroid/repo/icons-320/org.torproject.android.1630200102.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.torproject.android.1630200102.png \
     prebuilts/calyx/fdroid/repo/icons-320/org.torproject.torbrowser.2015690715.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.torproject.torbrowser.2015690715.png \
     prebuilts/calyx/fdroid/repo/icons-320/se.leap.riseupvpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/se.leap.riseupvpn.147.png \
@@ -88,7 +88,7 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-480/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.openobservatory.ooniprobe.59.png \
     prebuilts/calyx/fdroid/repo/icons-480/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.secuso.privacyfriendlyweather.6.png \
     prebuilts/calyx/fdroid/repo/icons-480/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.sufficientlysecure.keychain.55000.png \
-    prebuilts/calyx/fdroid/repo/icons-480/org.thoughtcrime.securesms.6305.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.thoughtcrime.securesms.6305.png \
+    prebuilts/calyx/fdroid/repo/icons-480/org.thoughtcrime.securesms.6400.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.thoughtcrime.securesms.6400.png \
     prebuilts/calyx/fdroid/repo/icons-480/org.torproject.android.1630200102.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.torproject.android.1630200102.png \
     prebuilts/calyx/fdroid/repo/icons-480/org.torproject.torbrowser.2015690715.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.torproject.torbrowser.2015690715.png \
     prebuilts/calyx/fdroid/repo/icons-480/se.leap.riseupvpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/se.leap.riseupvpn.147.png \
@@ -106,7 +106,7 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-640/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.openobservatory.ooniprobe.59.png \
     prebuilts/calyx/fdroid/repo/icons-640/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.secuso.privacyfriendlyweather.6.png \
     prebuilts/calyx/fdroid/repo/icons-640/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.sufficientlysecure.keychain.55000.png \
-    prebuilts/calyx/fdroid/repo/icons-640/org.thoughtcrime.securesms.6305.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.thoughtcrime.securesms.6305.png \
+    prebuilts/calyx/fdroid/repo/icons-640/org.thoughtcrime.securesms.6400.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.thoughtcrime.securesms.6400.png \
     prebuilts/calyx/fdroid/repo/icons-640/org.torproject.android.1630200102.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.torproject.android.1630200102.png \
     prebuilts/calyx/fdroid/repo/icons-640/org.torproject.torbrowser.2015690715.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.torproject.torbrowser.2015690715.png \
     prebuilts/calyx/fdroid/repo/icons-640/se.leap.riseupvpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/se.leap.riseupvpn.147.png \
@@ -125,7 +125,7 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.openobservatory.ooniprobe.59.png \
     prebuilts/calyx/fdroid/repo/icons/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.secuso.privacyfriendlyweather.6.png \
     prebuilts/calyx/fdroid/repo/icons/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.sufficientlysecure.keychain.55000.png \
-    prebuilts/calyx/fdroid/repo/icons/org.thoughtcrime.securesms.6305.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.thoughtcrime.securesms.6305.png \
+    prebuilts/calyx/fdroid/repo/icons/org.thoughtcrime.securesms.6400.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.thoughtcrime.securesms.6400.png \
     prebuilts/calyx/fdroid/repo/icons/org.torproject.android.1630200102.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.torproject.android.1630200102.png \
     prebuilts/calyx/fdroid/repo/icons/org.torproject.torbrowser.2015690715.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.torproject.torbrowser.2015690715.png \
     prebuilts/calyx/fdroid/repo/icons/se.leap.riseupvpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/se.leap.riseupvpn.147.png \
