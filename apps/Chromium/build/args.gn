@@ -18,7 +18,7 @@ ffmpeg_branding = "Chrome"
 proprietary_codecs = true
 
 enable_remoting = false
-enable_reporting = false
+enable_reporting = true # Build broken without this, COEP related
 enable_resource_whitelist_generation=false
 
 trichrome_certdigest = "a856485079bcb357bfbe69ba19a9ba43cd0ad9ab226752c780b6888afd48216b"
