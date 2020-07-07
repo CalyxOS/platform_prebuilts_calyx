@@ -5,16 +5,16 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-120/at.bitfire.davdroid.301010002.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/at.bitfire.davdroid.301010002.png \
     prebuilts/calyx/fdroid/repo/icons-120/com.artifex.mupdf.viewer.app.80.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/com.artifex.mupdf.viewer.app.80.png \
     prebuilts/calyx/fdroid/repo/icons-120/com.aurora.store.29.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/com.aurora.store.29.png \
-    prebuilts/calyx/fdroid/repo/icons-120/com.duckduckgo.mobile.android.55301.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/com.duckduckgo.mobile.android.55301.png \
-    prebuilts/calyx/fdroid/repo/icons-120/com.jarsilio.android.scrambledeggsif.52.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/com.jarsilio.android.scrambledeggsif.52.png \
+    prebuilts/calyx/fdroid/repo/icons-120/com.duckduckgo.mobile.android.55501.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/com.duckduckgo.mobile.android.55501.png \
+    prebuilts/calyx/fdroid/repo/icons-120/com.jarsilio.android.scrambledeggsif.54.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/com.jarsilio.android.scrambledeggsif.54.png \
     prebuilts/calyx/fdroid/repo/icons-120/com.yubico.yubioath.20199.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/com.yubico.yubioath.20199.png \
-    prebuilts/calyx/fdroid/repo/icons-120/eu.siacs.conversations.393.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/eu.siacs.conversations.393.png \
+    prebuilts/calyx/fdroid/repo/icons-120/eu.siacs.conversations.394.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/eu.siacs.conversations.394.png \
     prebuilts/calyx/fdroid/repo/icons-120/info.guardianproject.locationprivacy.31.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/info.guardianproject.locationprivacy.31.png \
     prebuilts/calyx/fdroid/repo/icons-120/org.briarproject.briar.android.10207.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.briarproject.briar.android.10207.png \
     prebuilts/calyx/fdroid/repo/icons-120/org.calyxinstitute.vpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.calyxinstitute.vpn.147.png \
     prebuilts/calyx/fdroid/repo/icons-120/org.dmfs.tasks.78500.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.dmfs.tasks.78500.png \
     prebuilts/calyx/fdroid/repo/icons-120/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.openobservatory.ooniprobe.59.png \
-    prebuilts/calyx/fdroid/repo/icons-120/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.secuso.privacyfriendlyweather.6.png \
+    prebuilts/calyx/fdroid/repo/icons-120/org.secuso.privacyfriendlyweather.7.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.secuso.privacyfriendlyweather.7.png \
     prebuilts/calyx/fdroid/repo/icons-120/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.sufficientlysecure.keychain.55000.png \
     prebuilts/calyx/fdroid/repo/icons-120/org.thoughtcrime.securesms.6640.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.thoughtcrime.securesms.6640.png \
     prebuilts/calyx/fdroid/repo/icons-120/org.torproject.android.1630200100.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-120/org.torproject.android.1630200100.png \
@@ -23,16 +23,16 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-160/at.bitfire.davdroid.301010002.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/at.bitfire.davdroid.301010002.png \
     prebuilts/calyx/fdroid/repo/icons-160/com.artifex.mupdf.viewer.app.80.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/com.artifex.mupdf.viewer.app.80.png \
     prebuilts/calyx/fdroid/repo/icons-160/com.aurora.store.29.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/com.aurora.store.29.png \
-    prebuilts/calyx/fdroid/repo/icons-160/com.duckduckgo.mobile.android.55301.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/com.duckduckgo.mobile.android.55301.png \
-    prebuilts/calyx/fdroid/repo/icons-160/com.jarsilio.android.scrambledeggsif.52.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/com.jarsilio.android.scrambledeggsif.52.png \
+    prebuilts/calyx/fdroid/repo/icons-160/com.duckduckgo.mobile.android.55501.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/com.duckduckgo.mobile.android.55501.png \
+    prebuilts/calyx/fdroid/repo/icons-160/com.jarsilio.android.scrambledeggsif.54.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/com.jarsilio.android.scrambledeggsif.54.png \
     prebuilts/calyx/fdroid/repo/icons-160/com.yubico.yubioath.20199.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/com.yubico.yubioath.20199.png \
-    prebuilts/calyx/fdroid/repo/icons-160/eu.siacs.conversations.393.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/eu.siacs.conversations.393.png \
+    prebuilts/calyx/fdroid/repo/icons-160/eu.siacs.conversations.394.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/eu.siacs.conversations.394.png \
     prebuilts/calyx/fdroid/repo/icons-160/info.guardianproject.locationprivacy.31.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/info.guardianproject.locationprivacy.31.png \
     prebuilts/calyx/fdroid/repo/icons-160/org.briarproject.briar.android.10207.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.briarproject.briar.android.10207.png \
     prebuilts/calyx/fdroid/repo/icons-160/org.calyxinstitute.vpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.calyxinstitute.vpn.147.png \
     prebuilts/calyx/fdroid/repo/icons-160/org.dmfs.tasks.78500.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.dmfs.tasks.78500.png \
     prebuilts/calyx/fdroid/repo/icons-160/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.openobservatory.ooniprobe.59.png \
-    prebuilts/calyx/fdroid/repo/icons-160/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.secuso.privacyfriendlyweather.6.png \
+    prebuilts/calyx/fdroid/repo/icons-160/org.secuso.privacyfriendlyweather.7.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.secuso.privacyfriendlyweather.7.png \
     prebuilts/calyx/fdroid/repo/icons-160/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.sufficientlysecure.keychain.55000.png \
     prebuilts/calyx/fdroid/repo/icons-160/org.thoughtcrime.securesms.6640.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.thoughtcrime.securesms.6640.png \
     prebuilts/calyx/fdroid/repo/icons-160/org.torproject.android.1630200100.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-160/org.torproject.android.1630200100.png \
@@ -41,16 +41,16 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-240/at.bitfire.davdroid.301010002.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/at.bitfire.davdroid.301010002.png \
     prebuilts/calyx/fdroid/repo/icons-240/com.artifex.mupdf.viewer.app.80.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/com.artifex.mupdf.viewer.app.80.png \
     prebuilts/calyx/fdroid/repo/icons-240/com.aurora.store.29.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/com.aurora.store.29.png \
-    prebuilts/calyx/fdroid/repo/icons-240/com.duckduckgo.mobile.android.55301.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/com.duckduckgo.mobile.android.55301.png \
-    prebuilts/calyx/fdroid/repo/icons-240/com.jarsilio.android.scrambledeggsif.52.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/com.jarsilio.android.scrambledeggsif.52.png \
+    prebuilts/calyx/fdroid/repo/icons-240/com.duckduckgo.mobile.android.55501.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/com.duckduckgo.mobile.android.55501.png \
+    prebuilts/calyx/fdroid/repo/icons-240/com.jarsilio.android.scrambledeggsif.54.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/com.jarsilio.android.scrambledeggsif.54.png \
     prebuilts/calyx/fdroid/repo/icons-240/com.yubico.yubioath.20199.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/com.yubico.yubioath.20199.png \
-    prebuilts/calyx/fdroid/repo/icons-240/eu.siacs.conversations.393.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/eu.siacs.conversations.393.png \
+    prebuilts/calyx/fdroid/repo/icons-240/eu.siacs.conversations.394.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/eu.siacs.conversations.394.png \
     prebuilts/calyx/fdroid/repo/icons-240/info.guardianproject.locationprivacy.31.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/info.guardianproject.locationprivacy.31.png \
     prebuilts/calyx/fdroid/repo/icons-240/org.briarproject.briar.android.10207.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.briarproject.briar.android.10207.png \
     prebuilts/calyx/fdroid/repo/icons-240/org.calyxinstitute.vpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.calyxinstitute.vpn.147.png \
     prebuilts/calyx/fdroid/repo/icons-240/org.dmfs.tasks.78500.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.dmfs.tasks.78500.png \
     prebuilts/calyx/fdroid/repo/icons-240/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.openobservatory.ooniprobe.59.png \
-    prebuilts/calyx/fdroid/repo/icons-240/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.secuso.privacyfriendlyweather.6.png \
+    prebuilts/calyx/fdroid/repo/icons-240/org.secuso.privacyfriendlyweather.7.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.secuso.privacyfriendlyweather.7.png \
     prebuilts/calyx/fdroid/repo/icons-240/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.sufficientlysecure.keychain.55000.png \
     prebuilts/calyx/fdroid/repo/icons-240/org.thoughtcrime.securesms.6640.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.thoughtcrime.securesms.6640.png \
     prebuilts/calyx/fdroid/repo/icons-240/org.torproject.android.1630200100.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-240/org.torproject.android.1630200100.png \
@@ -59,16 +59,16 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-320/at.bitfire.davdroid.301010002.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/at.bitfire.davdroid.301010002.png \
     prebuilts/calyx/fdroid/repo/icons-320/com.artifex.mupdf.viewer.app.80.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/com.artifex.mupdf.viewer.app.80.png \
     prebuilts/calyx/fdroid/repo/icons-320/com.aurora.store.29.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/com.aurora.store.29.png \
-    prebuilts/calyx/fdroid/repo/icons-320/com.duckduckgo.mobile.android.55301.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/com.duckduckgo.mobile.android.55301.png \
-    prebuilts/calyx/fdroid/repo/icons-320/com.jarsilio.android.scrambledeggsif.52.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/com.jarsilio.android.scrambledeggsif.52.png \
+    prebuilts/calyx/fdroid/repo/icons-320/com.duckduckgo.mobile.android.55501.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/com.duckduckgo.mobile.android.55501.png \
+    prebuilts/calyx/fdroid/repo/icons-320/com.jarsilio.android.scrambledeggsif.54.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/com.jarsilio.android.scrambledeggsif.54.png \
     prebuilts/calyx/fdroid/repo/icons-320/com.yubico.yubioath.20199.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/com.yubico.yubioath.20199.png \
-    prebuilts/calyx/fdroid/repo/icons-320/eu.siacs.conversations.393.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/eu.siacs.conversations.393.png \
+    prebuilts/calyx/fdroid/repo/icons-320/eu.siacs.conversations.394.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/eu.siacs.conversations.394.png \
     prebuilts/calyx/fdroid/repo/icons-320/info.guardianproject.locationprivacy.31.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/info.guardianproject.locationprivacy.31.png \
     prebuilts/calyx/fdroid/repo/icons-320/org.briarproject.briar.android.10207.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.briarproject.briar.android.10207.png \
     prebuilts/calyx/fdroid/repo/icons-320/org.calyxinstitute.vpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.calyxinstitute.vpn.147.png \
     prebuilts/calyx/fdroid/repo/icons-320/org.dmfs.tasks.78500.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.dmfs.tasks.78500.png \
     prebuilts/calyx/fdroid/repo/icons-320/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.openobservatory.ooniprobe.59.png \
-    prebuilts/calyx/fdroid/repo/icons-320/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.secuso.privacyfriendlyweather.6.png \
+    prebuilts/calyx/fdroid/repo/icons-320/org.secuso.privacyfriendlyweather.7.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.secuso.privacyfriendlyweather.7.png \
     prebuilts/calyx/fdroid/repo/icons-320/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.sufficientlysecure.keychain.55000.png \
     prebuilts/calyx/fdroid/repo/icons-320/org.thoughtcrime.securesms.6640.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.thoughtcrime.securesms.6640.png \
     prebuilts/calyx/fdroid/repo/icons-320/org.torproject.android.1630200100.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-320/org.torproject.android.1630200100.png \
@@ -77,16 +77,16 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-480/at.bitfire.davdroid.301010002.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/at.bitfire.davdroid.301010002.png \
     prebuilts/calyx/fdroid/repo/icons-480/com.artifex.mupdf.viewer.app.80.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/com.artifex.mupdf.viewer.app.80.png \
     prebuilts/calyx/fdroid/repo/icons-480/com.aurora.store.29.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/com.aurora.store.29.png \
-    prebuilts/calyx/fdroid/repo/icons-480/com.duckduckgo.mobile.android.55301.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/com.duckduckgo.mobile.android.55301.png \
-    prebuilts/calyx/fdroid/repo/icons-480/com.jarsilio.android.scrambledeggsif.52.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/com.jarsilio.android.scrambledeggsif.52.png \
+    prebuilts/calyx/fdroid/repo/icons-480/com.duckduckgo.mobile.android.55501.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/com.duckduckgo.mobile.android.55501.png \
+    prebuilts/calyx/fdroid/repo/icons-480/com.jarsilio.android.scrambledeggsif.54.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/com.jarsilio.android.scrambledeggsif.54.png \
     prebuilts/calyx/fdroid/repo/icons-480/com.yubico.yubioath.20199.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/com.yubico.yubioath.20199.png \
-    prebuilts/calyx/fdroid/repo/icons-480/eu.siacs.conversations.393.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/eu.siacs.conversations.393.png \
+    prebuilts/calyx/fdroid/repo/icons-480/eu.siacs.conversations.394.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/eu.siacs.conversations.394.png \
     prebuilts/calyx/fdroid/repo/icons-480/info.guardianproject.locationprivacy.31.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/info.guardianproject.locationprivacy.31.png \
     prebuilts/calyx/fdroid/repo/icons-480/org.briarproject.briar.android.10207.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.briarproject.briar.android.10207.png \
     prebuilts/calyx/fdroid/repo/icons-480/org.calyxinstitute.vpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.calyxinstitute.vpn.147.png \
     prebuilts/calyx/fdroid/repo/icons-480/org.dmfs.tasks.78500.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.dmfs.tasks.78500.png \
     prebuilts/calyx/fdroid/repo/icons-480/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.openobservatory.ooniprobe.59.png \
-    prebuilts/calyx/fdroid/repo/icons-480/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.secuso.privacyfriendlyweather.6.png \
+    prebuilts/calyx/fdroid/repo/icons-480/org.secuso.privacyfriendlyweather.7.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.secuso.privacyfriendlyweather.7.png \
     prebuilts/calyx/fdroid/repo/icons-480/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.sufficientlysecure.keychain.55000.png \
     prebuilts/calyx/fdroid/repo/icons-480/org.thoughtcrime.securesms.6640.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.thoughtcrime.securesms.6640.png \
     prebuilts/calyx/fdroid/repo/icons-480/org.torproject.android.1630200100.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-480/org.torproject.android.1630200100.png \
@@ -95,16 +95,16 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons-640/at.bitfire.davdroid.301010002.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/at.bitfire.davdroid.301010002.png \
     prebuilts/calyx/fdroid/repo/icons-640/com.artifex.mupdf.viewer.app.80.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/com.artifex.mupdf.viewer.app.80.png \
     prebuilts/calyx/fdroid/repo/icons-640/com.aurora.store.29.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/com.aurora.store.29.png \
-    prebuilts/calyx/fdroid/repo/icons-640/com.duckduckgo.mobile.android.55301.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/com.duckduckgo.mobile.android.55301.png \
-    prebuilts/calyx/fdroid/repo/icons-640/com.jarsilio.android.scrambledeggsif.52.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/com.jarsilio.android.scrambledeggsif.52.png \
+    prebuilts/calyx/fdroid/repo/icons-640/com.duckduckgo.mobile.android.55501.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/com.duckduckgo.mobile.android.55501.png \
+    prebuilts/calyx/fdroid/repo/icons-640/com.jarsilio.android.scrambledeggsif.54.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/com.jarsilio.android.scrambledeggsif.54.png \
     prebuilts/calyx/fdroid/repo/icons-640/com.yubico.yubioath.20199.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/com.yubico.yubioath.20199.png \
-    prebuilts/calyx/fdroid/repo/icons-640/eu.siacs.conversations.393.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/eu.siacs.conversations.393.png \
+    prebuilts/calyx/fdroid/repo/icons-640/eu.siacs.conversations.394.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/eu.siacs.conversations.394.png \
     prebuilts/calyx/fdroid/repo/icons-640/info.guardianproject.locationprivacy.31.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/info.guardianproject.locationprivacy.31.png \
     prebuilts/calyx/fdroid/repo/icons-640/org.briarproject.briar.android.10207.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.briarproject.briar.android.10207.png \
     prebuilts/calyx/fdroid/repo/icons-640/org.calyxinstitute.vpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.calyxinstitute.vpn.147.png \
     prebuilts/calyx/fdroid/repo/icons-640/org.dmfs.tasks.78500.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.dmfs.tasks.78500.png \
     prebuilts/calyx/fdroid/repo/icons-640/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.openobservatory.ooniprobe.59.png \
-    prebuilts/calyx/fdroid/repo/icons-640/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.secuso.privacyfriendlyweather.6.png \
+    prebuilts/calyx/fdroid/repo/icons-640/org.secuso.privacyfriendlyweather.7.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.secuso.privacyfriendlyweather.7.png \
     prebuilts/calyx/fdroid/repo/icons-640/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.sufficientlysecure.keychain.55000.png \
     prebuilts/calyx/fdroid/repo/icons-640/org.thoughtcrime.securesms.6640.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.thoughtcrime.securesms.6640.png \
     prebuilts/calyx/fdroid/repo/icons-640/org.torproject.android.1630200100.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons-640/org.torproject.android.1630200100.png \
@@ -113,17 +113,17 @@ PRODUCT_COPY_FILES += \
     prebuilts/calyx/fdroid/repo/icons/at.bitfire.davdroid.301010002.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/at.bitfire.davdroid.301010002.png \
     prebuilts/calyx/fdroid/repo/icons/com.artifex.mupdf.viewer.app.80.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/com.artifex.mupdf.viewer.app.80.png \
     prebuilts/calyx/fdroid/repo/icons/com.aurora.store.29.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/com.aurora.store.29.png \
-    prebuilts/calyx/fdroid/repo/icons/com.duckduckgo.mobile.android.55301.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/com.duckduckgo.mobile.android.55301.png \
-    prebuilts/calyx/fdroid/repo/icons/com.jarsilio.android.scrambledeggsif.52.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/com.jarsilio.android.scrambledeggsif.52.png \
+    prebuilts/calyx/fdroid/repo/icons/com.duckduckgo.mobile.android.55501.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/com.duckduckgo.mobile.android.55501.png \
+    prebuilts/calyx/fdroid/repo/icons/com.jarsilio.android.scrambledeggsif.54.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/com.jarsilio.android.scrambledeggsif.54.png \
     prebuilts/calyx/fdroid/repo/icons/com.yubico.yubioath.20199.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/com.yubico.yubioath.20199.png \
-    prebuilts/calyx/fdroid/repo/icons/eu.siacs.conversations.393.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/eu.siacs.conversations.393.png \
+    prebuilts/calyx/fdroid/repo/icons/eu.siacs.conversations.394.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/eu.siacs.conversations.394.png \
     prebuilts/calyx/fdroid/repo/icons/fdroid-icon.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/fdroid-icon.png \
     prebuilts/calyx/fdroid/repo/icons/info.guardianproject.locationprivacy.31.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/info.guardianproject.locationprivacy.31.png \
     prebuilts/calyx/fdroid/repo/icons/org.briarproject.briar.android.10207.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.briarproject.briar.android.10207.png \
     prebuilts/calyx/fdroid/repo/icons/org.calyxinstitute.vpn.147.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.calyxinstitute.vpn.147.png \
     prebuilts/calyx/fdroid/repo/icons/org.dmfs.tasks.78500.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.dmfs.tasks.78500.png \
     prebuilts/calyx/fdroid/repo/icons/org.openobservatory.ooniprobe.59.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.openobservatory.ooniprobe.59.png \
-    prebuilts/calyx/fdroid/repo/icons/org.secuso.privacyfriendlyweather.6.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.secuso.privacyfriendlyweather.6.png \
+    prebuilts/calyx/fdroid/repo/icons/org.secuso.privacyfriendlyweather.7.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.secuso.privacyfriendlyweather.7.png \
     prebuilts/calyx/fdroid/repo/icons/org.sufficientlysecure.keychain.55000.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.sufficientlysecure.keychain.55000.png \
     prebuilts/calyx/fdroid/repo/icons/org.thoughtcrime.securesms.6640.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.thoughtcrime.securesms.6640.png \
     prebuilts/calyx/fdroid/repo/icons/org.torproject.android.1630200100.png:$(TARGET_COPY_OUT_PRODUCT)/fdroid/repo/icons/org.torproject.android.1630200100.png \
