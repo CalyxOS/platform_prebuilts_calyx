@@ -1,14 +1,14 @@
-From 8b0a4e92ae30f5c63e2f56b9854187c7e66007b3 Mon Sep 17 00:00:00 2001
+From c73672530a06ad1ac3674b1303dc42f0d1b601ca Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Tue, 25 Dec 2018 16:19:51 -0500
-Subject: [PATCH 04/20] disable seed-based field trials
+Subject: [PATCH 04/21] disable seed-based field trials
 
 ---
  components/variations/service/variations_field_trial_creator.cc | 2 ++
  1 file changed, 2 insertions(+)
 
 diff --git a/components/variations/service/variations_field_trial_creator.cc b/components/variations/service/variations_field_trial_creator.cc
-index 131250bf13..33212910e6 100644
+index 131250bf1387..33212910e60e 100644
 --- a/components/variations/service/variations_field_trial_creator.cc
 +++ b/components/variations/service/variations_field_trial_creator.cc
 @@ -560,8 +560,10 @@ bool VariationsFieldTrialCreator::SetupFieldTrials(
@@ -23,5 +23,5 @@ index 131250bf13..33212910e6 100644
  
    platform_field_trials->SetupFeatureControllingFieldTrials(used_seed,
 -- 
-2.26.2
+2.20.1
 

@@ -1,14 +1,14 @@
-From d31571bfed637c1abdccb4c7b5b358fa8c6c214e Mon Sep 17 00:00:00 2001
+From f54b07472661170444492bbb22253a351fb63e60 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Thu, 24 Nov 2016 11:41:00 -0500
-Subject: [PATCH 08/20] disable metrics by default
+Subject: [PATCH 08/21] disable metrics by default
 
 ---
  .../chromium/chrome/browser/firstrun/FirstRunActivityBase.java  | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/chrome/android/java/src/org/chromium/chrome/browser/firstrun/FirstRunActivityBase.java b/chrome/android/java/src/org/chromium/chrome/browser/firstrun/FirstRunActivityBase.java
-index 66b90418b3..3a89a93d62 100644
+index 66b90418b390..3a89a93d6275 100644
 --- a/chrome/android/java/src/org/chromium/chrome/browser/firstrun/FirstRunActivityBase.java
 +++ b/chrome/android/java/src/org/chromium/chrome/browser/firstrun/FirstRunActivityBase.java
 @@ -36,7 +36,7 @@ public abstract class FirstRunActivityBase extends AsyncInitializationActivity {
@@ -21,5 +21,5 @@ index 66b90418b3..3a89a93d62 100644
      private boolean mNativeInitialized;
  
 -- 
-2.26.2
+2.20.1
 

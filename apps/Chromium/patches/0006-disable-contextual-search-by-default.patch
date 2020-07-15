@@ -1,7 +1,7 @@
-From 2cc013b1fcf0a901045b73d7e5c8205554a43f28 Mon Sep 17 00:00:00 2001
+From 6061ed540bda3496e1032e8682557249ff342094 Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Wed, 23 Nov 2016 09:26:51 -0500
-Subject: [PATCH 06/20] disable contextual search by default
+Subject: [PATCH 06/21] disable contextual search by default
 
 ---
  .../browser/contextualsearch/ContextualSearchFieldTrial.java    | 2 +-
@@ -9,7 +9,7 @@ Subject: [PATCH 06/20] disable contextual search by default
  2 files changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/chrome/android/java/src/org/chromium/chrome/browser/contextualsearch/ContextualSearchFieldTrial.java b/chrome/android/java/src/org/chromium/chrome/browser/contextualsearch/ContextualSearchFieldTrial.java
-index 508ab1db7b..d3395d2e00 100644
+index 508ab1db7b7b..d3395d2e0071 100644
 --- a/chrome/android/java/src/org/chromium/chrome/browser/contextualsearch/ContextualSearchFieldTrial.java
 +++ b/chrome/android/java/src/org/chromium/chrome/browser/contextualsearch/ContextualSearchFieldTrial.java
 @@ -287,7 +287,7 @@ public class ContextualSearchFieldTrial {
@@ -22,10 +22,10 @@ index 508ab1db7b..d3395d2e00 100644
  
      /**
 diff --git a/chrome/browser/profiles/profile.cc b/chrome/browser/profiles/profile.cc
-index 03f65f93fe..40050426c8 100644
+index e1582599124c..d49a8c201d7a 100644
 --- a/chrome/browser/profiles/profile.cc
 +++ b/chrome/browser/profiles/profile.cc
-@@ -189,7 +189,7 @@ void Profile::RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
+@@ -252,7 +252,7 @@ void Profile::RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
  #if defined(OS_ANDROID)
    registry->RegisterStringPref(
        prefs::kContextualSearchEnabled,
@@ -35,5 +35,5 @@ index 03f65f93fe..40050426c8 100644
  #endif  // defined(OS_ANDROID)
    registry->RegisterBooleanPref(prefs::kSessionExitedCleanly, true);
 -- 
-2.26.2
+2.20.1
 

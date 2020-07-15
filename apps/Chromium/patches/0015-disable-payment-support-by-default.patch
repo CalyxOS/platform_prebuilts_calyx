@@ -1,14 +1,14 @@
-From 2896df3144f1a8e34bd0920607c0c5a76d5195c0 Mon Sep 17 00:00:00 2001
+From e345b2a4ebe6b900fbf6db9e747b6fbf6b7e7a5f Mon Sep 17 00:00:00 2001
 From: Daniel Micay <danielmicay@gmail.com>
 Date: Tue, 18 Jun 2019 22:28:53 -0400
-Subject: [PATCH 15/20] disable payment support by default
+Subject: [PATCH 15/21] disable payment support by default
 
 ---
  components/payments/core/payment_prefs.cc | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/components/payments/core/payment_prefs.cc b/components/payments/core/payment_prefs.cc
-index 9590d9494e..787ff68af1 100644
+index 9590d9494ed1..787ff68af12a 100644
 --- a/components/payments/core/payment_prefs.cc
 +++ b/components/payments/core/payment_prefs.cc
 @@ -16,7 +16,7 @@ const char kCanMakePaymentEnabled[] = "payments.can_make_payment_enabled";
@@ -21,5 +21,5 @@ index 9590d9494e..787ff68af1 100644
  }
  
 -- 
-2.26.2
+2.20.1
 
