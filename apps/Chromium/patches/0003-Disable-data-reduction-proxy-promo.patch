@@ -1,14 +1,14 @@
-From 4c6553f5f56ddcf919a1f390d3b6256c7a2d9aff Mon Sep 17 00:00:00 2001
+From a3e03f18697a06df8851791b53183ddc49598303 Mon Sep 17 00:00:00 2001
 From: Chirayu Desai <chirayudesai1@gmail.com>
 Date: Sat, 8 Feb 2020 01:21:14 +0530
-Subject: [PATCH 03/21] Disable data reduction proxy promo
+Subject: [PATCH 03/20] Disable data reduction proxy promo
 
 ---
  .../net/spdyproxy/DataReductionProxySettings.java      | 10 ++++++----
  1 file changed, 6 insertions(+), 4 deletions(-)
 
 diff --git a/chrome/android/java/src/org/chromium/chrome/browser/net/spdyproxy/DataReductionProxySettings.java b/chrome/android/java/src/org/chromium/chrome/browser/net/spdyproxy/DataReductionProxySettings.java
-index b785ac427f28..fdc3f02889ee 100644
+index b785ac427f..fdc3f02889 100644
 --- a/chrome/android/java/src/org/chromium/chrome/browser/net/spdyproxy/DataReductionProxySettings.java
 +++ b/chrome/android/java/src/org/chromium/chrome/browser/net/spdyproxy/DataReductionProxySettings.java
 @@ -130,14 +130,16 @@ public class DataReductionProxySettings {
@@ -33,5 +33,5 @@ index b785ac427f28..fdc3f02889ee 100644
  
      /** Returns true if the snackbar promo is allowed to be shown. */
 -- 
-2.20.1
+2.28.0
 
