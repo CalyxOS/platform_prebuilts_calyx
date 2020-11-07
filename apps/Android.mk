@@ -42,7 +42,7 @@ LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MULTILIB := both
 LOCAL_REQUIRED_MODULES := \
         TrichromeLibrary
-LOCAL_OVERRIDES_PACKAGES := Browser2
+LOCAL_OVERRIDES_PACKAGES := Browser2 QuickSearchBox
 LOCAL_MODULE_TARGET_ARCH := arm64
 my_src_arch := $(call get-prebuilt-src-arch,$(LOCAL_MODULE_TARGET_ARCH))
 LOCAL_SRC_FILES := Chromium/$(my_src_arch)/TrichromeChrome.apk
